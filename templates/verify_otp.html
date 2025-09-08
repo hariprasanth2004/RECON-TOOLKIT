@@ -1,0 +1,10 @@
+
+{% extends "base.html" %}{% block content %}
+<div class="row justify-content-center"><div class="col-md-5"><div class="card shadow-sm"><div class="card-body">
+<h4 class="mb-3">Verify OTP & Reset Password</h4>
+<form method="post"><input type="hidden" name="email" value="{{ email }}">
+<div class="mb-3"><label>OTP</label><input name="otp" class="form-control" required maxlength="6"></div>
+<div class="mb-3"><label>New Password</label><input name="password" type="password" class="form-control" required minlength="8"></div>
+<button class="btn btn-primary w-100">Update Password</button></form>
+</div></div></div></div>
+{% endblock %}

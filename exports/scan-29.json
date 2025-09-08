@@ -1,0 +1,16 @@
+{
+  "scan": {
+    "id": 29,
+    "target": "google.com",
+    "options": {
+      "subdomains": false,
+      "whois": false,
+      "shodan": false,
+      "crtsh": false,
+      "profile": false,
+      "s3": false,
+      "phishing": false
+    }
+  },
+  "results": {}
+}

@@ -1,0 +1,8 @@
+Flask==3.0.3
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.1
+mysql-connector-python==9.0.0
+requests==2.32.3
+shodan==1.30.0
+sublist3r==1.0
+python-whois==0.9.4

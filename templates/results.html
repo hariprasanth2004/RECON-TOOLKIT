@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scan Results</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css" rel="stylesheet">
+
+  <style>
+    /* Gradient Background */
+    body {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #f8f9fa;
+      min-height: 100vh;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(90deg, #ff512f, #dd2476);
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.4);
+    }
+
+    /* Cards */
+    .card {
+      border-radius: 18px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+      background: #ffffff;
+      color: #212529;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+    }
+    .card-title {
+      font-weight: bold;
+      color: #0d6efd;
+    }
+
+    /* Section Titles */
+    .section-title {
+      margin-top: 40px;
+      margin-bottom: 15px;
+      font-weight: bold;
+      font-size: 1.4rem;
+      color: #ffd700;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+    }
+
+    /* JSON Display */
+    pre {
+      max-height: 400px;
+      overflow-y: auto;
+      background: #1e1e1e;
+      color: #f8f9fa;
+      padding: 15px;
+      border-radius: 12px;
+      border: 1px solid #444;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.4);
+    }
+
+    /* Buttons */
+    .btn-primary {
+      background: linear-gradient(90deg, #00b09b, #96c93d);
+      border: none;
+      font-weight: bold;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+    }
+    .btn-primary:hover {
+      background: linear-gradient(90deg, #96c93d, #00b09b);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+    }
+    .btn-secondary {
+      background: linear-gradient(90deg, #2193b0, #6dd5ed);
+      border: none;
+      border-radius: 30px;
+    }
+    .btn-danger {
+      background: linear-gradient(90deg, #ff416c, #ff4b2b);
+      border: none;
+      border-radius: 30px;
+    }
+
+    /* Footer */
+    footer {
+      color: #ddd;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="{{ url_for('dashboard') }}">🕵 Recon Toolkit</a>
+      <a href="{{ url_for('dashboard') }}" class="btn btn-outline-light btn-sm">🏠 Dashboard</a>
+    </div>
+  </nav>
+
+  <div class="container py-5">
+
+    <!-- Header -->
+    <div class="text-center mb-4">
+      <h1 class="fw-bold text-warning">
+        📊 Scan Results for {{ scan.target }}
+      </h1>
+      <p class="text-light">
+        <strong>Scan ID:</strong> {{ scan.id }} |
+        <strong>Date:</strong> {{ date if date else "N/A" }}
+      </p>
+    </div>
+
+    <!-- Options Selected -->
+    <div class="card mb-4">
+      <div class="card-body">
+        <h5 class="card-title">🔧 Options Selected</h5>
+        {% if options %}
+          <pre><code class="json">{{ options | tojson(indent=2) }}</code></pre>
+        {% else %}
+          <p class="text-muted">No options provided</p>
+        {% endif %}
+      </div>
+    </div>
+
+    <!-- Results by Module -->
+    {% if results %}
+      {% for module, data in results.items() %}
+        <h4 class="section-title">📌 {{ module|capitalize }} Results</h4>
+        <div class="card mb-3">
+          <div class="card-body">
+            {% if data %}
+              {% if data is string %}
+                <pre><code>{{ data }}</code></pre>
+              {% elif data is mapping %}
+                <pre><code class="json">{{ data | tojson(indent=2) }}</code></pre>
+              {% elif data is sequence %}
+                <ul class="list-group list-group-flush">
+                  {% for item in data %}
+                    <li class="list-group-item">{{ item }}</li>
+                  {% endfor %}
+                </ul>
+              {% else %}
+                <pre><code class="json">{{ data | tojson(indent=2) }}</code></pre>
+              {% endif %}
+            {% else %}
+              <p class="text-muted">No data found.</p>
+            {% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    {% else %}
+      <div class="alert alert-warning">🚨 No results available – Try running a scan again.</div>
+    {% endif %}
+
+    <!-- Raw JSON -->
+    <h4 class="section-title">📂 Raw JSON Output</h4>
+    {% if results %}
+      <button class="btn btn-primary mb-3" data-bs-toggle="collapse" data-bs-target="#jsonData">
+        Show / Hide Results
+      </button>
+      <div id="jsonData" class="collapse">
+        <pre><code class="json">{{ results | tojson(indent=2) }}</code></pre>
+      </div>
+    {% else %}
+      <p class="text-muted">No raw results available.</p>
+    {% endif %}
+
+    <!-- Action Buttons -->
+    <div class="text-center mt-4">
+      <a href="{{ url_for('dashboard') }}" class="btn btn-secondary">⬅ Back to Dashboard</a>
+      {% if scan.id %}
+        <a href="{{ url_for('download', scan_id=scan.id) }}" class="btn btn-primary">⬇ Download JSON</a>
+      {% endif %}
+      <a href="{{ url_for('logout') }}" class="btn btn-danger">🚪 Logout</a>
+    </div>
+
+  </div>
+
+  <footer class="text-center mt-5 mb-3">
+    Recon Toolkit © 2025 | Built with ❤️ using Flask & Bootstrap
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>hljs.highlightAll();</script>
+</body>
+</html>

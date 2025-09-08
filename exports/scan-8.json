@@ -1,0 +1,4724 @@
+{
+  "scan": {
+    "id": 8,
+    "target": "google.com",
+    "options": {
+      "subdomains": true,
+      "whois": true,
+      "shodan": true,
+      "crtsh": true,
+      "profile": true,
+      "s3": true,
+      "phishing": true
+    }
+  },
+  "results": {
+    "subdomains": [
+      "www.google.com",
+      "mail.google.com"
+    ],
+    "crtsh": [
+      "aarjav-b480g7k2ab9@checkout.google.com",
+      "accounts.flexpack.google.com",
+      "accounts.freezone.google.com",
+      "accounts.google.com",
+      "ads-compare.eem.corp.google.com",
+      "adwords.google.com",
+      "alt1.aspmx.l.google.com",
+      "alt1.gmail-smtp-in.l.google.com",
+      "alt1.gmr-smtp-in.l.google.com",
+      "alt2.aspmx.l.google.com",
+      "alt2.gmail-smtp-in.l.google.com",
+      "alt2.gmr-smtp-in.l.google.com",
+      "alt3.aspmx.l.google.com",
+      "alt3.gmail-smtp-in.l.google.com",
+      "alt3.gmr-smtp-in.l.google.com",
+      "alt4.aspmx.l.google.com",
+      "alt4.gmail-smtp-in.l.google.com",
+      "alt4.gmr-smtp-in.l.google.com",
+      "answers.google.com",
+      "apis.corp.google.com",
+      "appengine.google.com",
+      "apps-secure-data-connector.google.com",
+      "aspmx.l.google.com",
+      "audioads.google.com",
+      "auth.corp.google.com",
+      "bigstore-test.corp.google.com",
+      "bigstore.corp.google.com",
+      "blogger.corp.google.com",
+      "blogspot.corp.google.com",
+      "c.docs.google.com",
+      "c.pack.google.com",
+      "c.play.google.com",
+      "c.video.google.com",
+      "cache1.c.docs.google.com",
+      "cache1.c.play.google.com",
+      "cache1.c.video.google.com",
+      "cache2.c.docs.google.com",
+      "cache2.c.play.google.com",
+      "cache2.c.video.google.com",
+      "cache3.c.docs.google.com",
+      "cache3.c.play.google.com",
+      "cache3.c.video.google.com",
+      "cache4.c.docs.google.com",
+      "cache4.c.play.google.com",
+      "cache4.c.video.google.com",
+      "cache5.c.docs.google.com",
+      "cache5.c.play.google.com",
+      "cache5.c.video.google.com",
+      "cache6.c.docs.google.com",
+      "cache6.c.play.google.com",
+      "cache6.c.video.google.com",
+      "cache7.c.docs.google.com",
+      "cache7.c.play.google.com",
+      "cache7.c.video.google.com",
+      "cache8.c.docs.google.com",
+      "cache8.c.play.google.com",
+      "cache8.c.video.google.com",
+      "cag.ext.google.com",
+      "cert-test.sandbox.google.com",
+      "checkout.google.com",
+      "chrome.google.com",
+      "client-channel.google.com",
+      "clients.google.com",
+      "cloud.google.com",
+      "cod.ext.google.com",
+      "code.google.com",
+      "corp-backups.corp.google.com",
+      "corp.google.com",
+      "da.ext.corp.google.com",
+      "da.ext.google.com",
+      "dasher-qa.corp.google.com",
+      "dasher.corp.google.com",
+      "demetrius-codespot.corp.google.com",
+      "demetrius-googlecode.corp.google.com",
+      "demetrius.corp.google.com",
+      "devconsole-testers.sandbox.google.com",
+      "developer.google.com",
+      "developers.google.com",
+      "dfa7.corp.google.com",
+      "dg.video.google.com",
+      "docs-dev.corp.google.com",
+      "docs-nightly.corp.google.com",
+      "docs-platinum.corp.google.com",
+      "docs-qa.corp.google.com",
+      "docs.google.com",
+      "docs.sandbox.google.com",
+      "drive-test.corp.google.com",
+      "drive.google.com",
+      "drive.sandbox.google.com",
+      "dthree.corp.google.com",
+      "ecc-test.sandbox.google.com",
+      "eggroll.ext.google.com",
+      "ext.google.com",
+      "flexpack.google.com",
+      "focus.corp.google.com",
+      "fra-da.ext.google.com",
+      "freezone.accounts.google.com",
+      "freezone.google.com",
+      "freezone.m.google.com",
+      "freezone.mail.google.com",
+      "friendconnect.google.com",
+      "gaiastaging.flexpack.google.com",
+      "gaiastaging.freezone.google.com",
+      "games.corp.google.com",
+      "git.corp.google.com",
+      "glass-eur.ext.google.com",
+      "glass-mtv.ext.google.com",
+      "glass-twd.ext.google.com",
+      "glass.ext.google.com",
+      "gmail-smtp-in.l.google.com",
+      "gmail.google.com",
+      "gmr-smtp-in.l.google.com",
+      "google.com",
+      "googlesource.corp.google.com",
+      "hosted-id.google.com",
+      "hot-da.ext.google.com",
+      "hyd-da.ext.google.com",
+      "ice.ext.google.com",
+      "ics.prod.google.com",
+      "jmt0.google.com",
+      "jotspot-qa08.corp.google.com",
+      "login.corp.google.com",
+      "loop.corp.google.com",
+      "m.google.com",
+      "m.guts.corp.google.com",
+      "m.gutsdev.corp.google.com",
+      "mail.flexpack.google.com",
+      "mail.freezone.google.com",
+      "mail.google.com",
+      "meeting.ext.google.com",
+      "misc-sni.google.com",
+      "misc.google.com",
+      "mtalk.google.com",
+      "mtv-da-1.ad.corp.google.com",
+      "mtv-da.corp.google.com",
+      "mtv-da.ext.google.com",
+      "mx.google.com",
+      "mygeist.corp.google.com",
+      "mygeist2010.corp.google.com",
+      "news.freezone.google.com",
+      "onex.wifi.google.com",
+      "orkut-fixprod.corp.google.com",
+      "orkut-impersonation.corp.google.com",
+      "orkut-ocdemo.corp.google.com",
+      "orkut-qa.corp.google.com",
+      "orkut-staging.corp.google.com",
+      "orkut-uberproxy.corp.google.com",
+      "orkut-vctask0.corp.google.com",
+      "orkut-vcvrfy.corp.google.com",
+      "orkut-yhtask0.corp.google.com",
+      "orkut-yhvrfy.corp.google.com",
+      "orkut-yqtask0.corp.google.com",
+      "orkut-yqvrfy.corp.google.com",
+      "oz-gmail.corp.google.com",
+      "oz-s2.corp.google.com",
+      "oz-www.corp.google.com",
+      "photos.google.com",
+      "plus.corp.google.com",
+      "plus.flexpack.google.com",
+      "plus.freezone.google.com",
+      "plus.google.com",
+      "plusone.corp.google.com",
+      "postini.corp.google.com",
+      "profiles.corp.google.com",
+      "prom-qa.corp.google.com",
+      "prom-qa.sandbox.google.com",
+      "prom-test.corp.google.com",
+      "prom-test.sandbox.google.com",
+      "prom.corp.google.com",
+      "proxyconfig.corp.google.com",
+      "qa.adz.google.com",
+      "reseed.corp.google.com",
+      "sandbox.google.com",
+      "script.sandbox.google.com",
+      "search.corp.google.com",
+      "search.flexpack.google.com",
+      "search.freezone.google.com",
+      "services.google.com",
+      "sites-googlegroups-nightly.corp.google.com",
+      "sites-googlegroups-qa01.corp.google.com",
+      "sites-googlegroups-qa02.corp.google.com",
+      "sites-googlegroups-qa03.corp.google.com",
+      "sites-googlegroups-qa04.corp.google.com",
+      "sites-googlegroups-qa05.corp.google.com",
+      "sites-googlegroups-qa06.corp.google.com",
+      "sites-googlegroups-qa07.corp.google.com",
+      "sites-googlegroups-qa08.corp.google.com",
+      "sites-googlegroups-tctest.corp.google.com",
+      "sites.google.com",
+      "sites.sandbox.google.com",
+      "soaproxyprod01.ext.google.com",
+      "soaproxytest01.ext.google.com",
+      "spdy-proxy-debug.ext.google.com",
+      "spdy-proxy.ext.google.com",
+      "staging-a.blogger.corp.google.com",
+      "staging-b.blogger.corp.google.com",
+      "staging-c.blogger.corp.google.com",
+      "staging-d.blogger.corp.google.com",
+      "staging-daily.blogger.corp.google.com",
+      "staging-daily.blogspot.corp.google.com",
+      "staging-gaia.blogger.corp.google.com",
+      "staging-git.corp.google.com",
+      "staging-googlesource.corp.google.com",
+      "staging-prod.blogger.corp.google.com",
+      "staging-weekly.blogger.corp.google.com",
+      "staging-weekly.blogspot.corp.google.com",
+      "talk.google.com",
+      "talkgadget.google.com",
+      "test.postini.corp.google.com",
+      "twd-da.ext.google.com",
+      "twdsalesgsa.twd.corp.google.com",
+      "uberproxy-nocert.corp.google.com",
+      "uberproxy-san.corp.google.com",
+      "uberproxy.corp.google.com",
+      "upload.google.com",
+      "upload.video.google.com",
+      "urchin.corp.google.com",
+      "url.google.com",
+      "vp.video.l.google.com",
+      "webdrive-test-canary.corp.google.com",
+      "webdrive-test-prod.corp.google.com",
+      "wifi.google.com",
+      "www.flexpack.google.com",
+      "www.freezone.google.com",
+      "www.google.com"
+    ],
+    "whois": {
+      "domain_name": [
+        "GOOGLE.COM",
+        "google.com"
+      ],
+      "registrar": "MarkMonitor, Inc.",
+      "whois_server": "whois.markmonitor.com",
+      "referral_url": null,
+      "updated_date": [
+        "2019-09-09 15:39:04",
+        "2024-08-02 02:17:33+00:00"
+      ],
+      "creation_date": [
+        "1997-09-15 04:00:00",
+        "1997-09-15 07:00:00+00:00"
+      ],
+      "expiration_date": [
+        "2028-09-14 04:00:00",
+        "2028-09-13 07:00:00+00:00"
+      ],
+      "name_servers": [
+        "NS1.GOOGLE.COM",
+        "NS2.GOOGLE.COM",
+        "NS3.GOOGLE.COM",
+        "NS4.GOOGLE.COM",
+        "ns4.google.com",
+        "ns2.google.com",
+        "ns3.google.com",
+        "ns1.google.com"
+      ],
+      "status": [
+        "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+        "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+        "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited",
+        "serverDeleteProhibited https://icann.org/epp#serverDeleteProhibited",
+        "serverTransferProhibited https://icann.org/epp#serverTransferProhibited",
+        "serverUpdateProhibited https://icann.org/epp#serverUpdateProhibited",
+        "clientUpdateProhibited (https://www.icann.org/epp#clientUpdateProhibited)",
+        "clientTransferProhibited (https://www.icann.org/epp#clientTransferProhibited)",
+        "clientDeleteProhibited (https://www.icann.org/epp#clientDeleteProhibited)",
+        "serverUpdateProhibited (https://www.icann.org/epp#serverUpdateProhibited)",
+        "serverTransferProhibited (https://www.icann.org/epp#serverTransferProhibited)",
+        "serverDeleteProhibited (https://www.icann.org/epp#serverDeleteProhibited)"
+      ],
+      "emails": [
+        "abusecomplaints@markmonitor.com",
+        "whoisrequest@markmonitor.com"
+      ],
+      "dnssec": "unsigned",
+      "name": null,
+      "org": "Google LLC",
+      "address": null,
+      "city": null,
+      "state": null,
+      "registrant_postal_code": null,
+      "country": "US"
+    },
+    "shodan": {
+      "matches": [
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:25:57.063529",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "e3708215-5230-497d-ada0-3450b72cfaf6",
+            "crawler": "d782b8552576a4738e40bdc31be872102b45c1c8"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-241.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579761,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 9154,
+          "ip_str": "104.133.128.241"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:25:40.786782",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "https-simple-new",
+            "ptr": true,
+            "options": {},
+            "id": "200b1116-5bc5-4b10-b3a9-5d962b96a64a",
+            "crawler": "bf213bc419cc8491376c12af31e32623c1b6f467"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-165.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579685,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 8880,
+          "ip_str": "104.133.128.165"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:25:35.616965",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "85a2598833c03b2cff4b6d747001845f87a89147",
+            "options": {},
+            "module": "auto",
+            "id": "805708ff-8236-4d31-8b57-f39dd051fd8d"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-122.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579642,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 21272,
+          "ip_str": "104.133.128.122"
+        },
+        {
+          "hash": -2095285898,
+          "asn": "AS8708",
+          "http": {
+            "status": 404,
+            "robots_hash": -871861326,
+            "redirects": [],
+            "title_hash": -528944788,
+            "securitytxt": null,
+            "title": "Error 404 (Not Found)!!1",
+            "sitemap_hash": null,
+            "robots": "User-agent: *\nDisallow: /",
+            "dom_hash": 592782032,
+            "headers_hash": 1164103235,
+            "host": "86.127.118.144",
+            "html": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That\u2019s an error.</ins>\n  <p>The requested URL <code>/</code> was not found on this server.  <ins>That\u2019s all we know.</ins>\n",
+            "server_hash": 789017673,
+            "location": "/",
+            "securitytxt_hash": null,
+            "server": "gvs 1.0",
+            "sitemap": null,
+            "html_hash": 1735991695
+          },
+          "os": null,
+          "timestamp": "2025-08-31T15:25:04.823384",
+          "isp": "DIGI ROMANIA S.A.",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "https",
+            "ptr": true,
+            "options": {},
+            "id": "30844a0d-25d5-4bb0-b4e3-4c4c4b8c141f",
+            "crawler": "ff86e688231c6949ffdf668cab6dfe300bd98baf"
+          },
+          "ssl": {
+            "chain_sha256": [
+              "377f443e6d9764d7b18d511414f3fb5317cbe2c93dd7644eab9c48dfd613f22a",
+              "e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4",
+              "3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"
+            ],
+            "jarm": "29d3fd00029d29d21c42d43d00041da8f4179a47d9a9b5925b8832f26a448a",
+            "tlsext": [
+              {
+                "id": 51,
+                "name": "key_share"
+              },
+              {
+                "id": 43,
+                "name": "supported_versions"
+              }
+            ],
+            "chain": [
+              "-----BEGIN CERTIFICATE-----\nMIIGyzCCBbOgAwIBAgIRAP/v9vFbfVuYCmBLdZ9cZp8wDQYJKoZIhvcNAQELBQAw\nOzELMAkGA1UEBhMCVVMxHjAcBgNVBAoTFUdvb2dsZSBUcnVzdCBTZXJ2aWNlczEM\nMAoGA1UEAxMDV1IyMB4XDTI1MDgxMjE0MzEyNVoXDTI1MTAyMTE0MzEyNFowHDEa\nMBgGA1UEAwwRKi5nb29nbGV2aWRlby5jb20wggEiMA0GCSqGSIb3DQEBAQUAA4IB\nDwAwggEKAoIBAQCrKuB6zUCCMPv88PCT0cYbCRcxEiyqIJ4D6latN7W4EieS23bB\nYvKUyxVAhaBrCyvxhlIPZIr/c97uIK7qMPtmhV9xLpP1EOrMC4TE0DFkIhjWpIRY\nYg02MFmliA5vi/RFQU4gvVGjFlNd0KkoOb99E0kaJ3t99p4fic4wquJuZNhmXLnk\nd78AjbnUVTPD6BnmD0hSoJjdKXAQg/zf9DYmyM8ZUcrcFU81roOBfWoet8ixDz4D\n2cMi6bFmeAruhScHFS4oXb6iIxp0Z7yOBiubaNgGxVXtxPn1eCGcAhuQbId0z/Js\nk2C+C8nEoJavTMq5qNXiyEVjBEeDv3uS8gZ7AgMBAAGjggPnMIID4zAOBgNVHQ8B\nAf8EBAMCBaAwEwYDVR0lBAwwCgYIKwYBBQUHAwEwDAYDVR0TAQH/BAIwADAdBgNV\nHQ4EFgQU/KYkJnHUmi935ygobEGIqiyBZxcwHwYDVR0jBBgwFoAU3hse7XkV1D43\nJMMhu+w0OW1CsjAwWAYIKwYBBQUHAQEETDBKMCEGCCsGAQUFBzABhhVodHRwOi8v\nby5wa2kuZ29vZy93cjIwJQYIKwYBBQUHMAKGGWh0dHA6Ly9pLnBraS5nb29nL3dy\nMi5jcnQwggG9BgNVHREEggG0MIIBsIIRKi5nb29nbGV2aWRlby5jb22CFCouYTEu\nZ29vZ2xldmlkZW8uY29tghYqLmExLmdvb2dsZXZhZHMtY24uY29tggkqLmJkbi5k\nZXaCFSoub3JpZ2luLXRlc3QuYmRuLmRldoInKi5jLmRvYy0wLTAtc2ouc2ouZ29v\nZ2xldXNlcmNvbnRlbnQuY29tggwqLmMuMm1kbi5uZXSCDyouYy4ybWRuLWNuLm5l\ndIIVKi5kYWkuZ29vZ2xldmlkZW8uY29tghcqLmRhaS5nb29nbGV2YWRzLWNuLmNv\nbYIPKi5nb29nbGV6aXAubmV0ggoqLmd2dDEuY29tgg0qLmd2dDEtY24uY29tghcq\nLm9mZmxpbmUtbWFwcy5ndnQxLmNvbYIPKi5zbmFwLmd2dDEuY29tghIqLnNuYXAu\nZ3Z0MS1jbi5jb22CESouZ2NwY2RuLmd2dDEuY29tghN4bi0tbmdzdHItbHJhOGou\nY29tghUqLnhuLS1uZ3N0ci1scmE4ai5jb22CC2kueXRpbWcuY29tgh1wbGF5LWxo\nLmdvb2dsZXVzZXJjb250ZW50LmNvbTATBgNVHSAEDDAKMAgGBmeBDAECATA2BgNV\nHR8ELzAtMCugKaAnhiVodHRwOi8vYy5wa2kuZ29vZy93cjIvNzVyNFp5QTN2QTAu\nY3JsMIIBBAYKKwYBBAHWeQIEAgSB9QSB8gDwAHYA3dzKNJXX4RYF55Uy+sef+D0c\nUN/bADoUEnYKLKy7yCoAAAGYnuhk9QAABAMARzBFAiAmpyyaASAufOPmVhNAQbXE\nmDyQ0Xxmg0q91FjMmzFcVgIhAK5DCdyBE8oEXO9y6n0pmJ8Fm2sCAZD6PGctAxL2\nqeUUAHYAzPsPaoVxCWX+lZtTzumyfCLphVwNl422qX5UwP5MDbAAAAGYnuhp4QAA\nBAMARzBFAiBHS4o1w3qafs6Wu0+4TWAaUIRb3icjJKGIvEOdb0KHPAIhAIjDmZf1\nTLPZ0Aii/qgBSvfMbTVmuO3FxPSL/aBsRSn7MA0GCSqGSIb3DQEBCwUAA4IBAQCP\negyLr4V5In/b9rTeEledcYer8ZzW8VuzwyNWUZbkgLJMDxN6t0DzizWyXL/MiP0H\n+MVAQ2odrkNc0vxDaa7dggCL1C163eFX5Bwk155AB7B+Z4nD9e1C3W8XZEeUj2Mb\npiTPAWnr8Dj5dD+bYkRqhRqwXaLHGvQv6EkyqUXUMqDiT+1r4dOEBPbXwBwqvxPl\nZYoZdpV9ZlF8ljP7PAOJEZSxowuHQRXVOKhFADx2wJOjdBOfyQGwif0xt8XtRfR8\n88q8JDTZauuagm4pPNzvGrvAGBhY67C/0aBhlOEuVOEEPuLE8X6WBUIlaLBxWPZG\nv5iMzTaOotnSwU97O8cg\n-----END CERTIFICATE-----\n",
+              "-----BEGIN CERTIFICATE-----\nMIIFCzCCAvOgAwIBAgIQf/AFoHxM3tEArZ1mpRB7mDANBgkqhkiG9w0BAQsFADBH\nMQswCQYDVQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExM\nQzEUMBIGA1UEAxMLR1RTIFJvb3QgUjEwHhcNMjMxMjEzMDkwMDAwWhcNMjkwMjIw\nMTQwMDAwWjA7MQswCQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNl\ncnZpY2VzMQwwCgYDVQQDEwNXUjIwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEK\nAoIBAQCp/5x/RR5wqFOfytnlDd5GV1d9vI+aWqxG8YSau5HbyfsvAfuSCQAWXqAc\n+MGr+XgvSszYhaLYWTwO0xj7sfUkDSbutltkdnwUxy96zqhMt/TZCPzfhyM1IKji\naeKMTj+xWfpgoh6zySBTGYLKNlNtYE3pAJH8do1cCA8Kwtzxc2vFE24KT3rC8gIc\nLrRjg9ox9i11MLL7q8Ju26nADrn5Z9TDJVd06wW06Y613ijNzHoU5HEDy01hLmFX\nxRmpC5iEGuh5KdmyjS//V2pm4M6rlagplmNwEmceOuHbsCFx13ye/aoXbv4r+zgX\nFNFmp6+atXDMyGOBOozAKql2N87jAgMBAAGjgf4wgfswDgYDVR0PAQH/BAQDAgGG\nMB0GA1UdJQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjASBgNVHRMBAf8ECDAGAQH/\nAgEAMB0GA1UdDgQWBBTeGx7teRXUPjckwyG77DQ5bUKyMDAfBgNVHSMEGDAWgBTk\nrysmcRorSCeFL1JmLO/wiRNxPjA0BggrBgEFBQcBAQQoMCYwJAYIKwYBBQUHMAKG\nGGh0dHA6Ly9pLnBraS5nb29nL3IxLmNydDArBgNVHR8EJDAiMCCgHqAchhpodHRw\nOi8vYy5wa2kuZ29vZy9yL3IxLmNybDATBgNVHSAEDDAKMAgGBmeBDAECATANBgkq\nhkiG9w0BAQsFAAOCAgEARXWL5R87RBOWGqtY8TXJbz3S0DNKhjO6V1FP7sQ02hYS\nTL8Tnw3UVOlIecAwPJQl8hr0ujKUtjNyC4XuCRElNJThb0Lbgpt7fyqaqf9/qdLe\nSiDLs/sDA7j4BwXaWZIvGEaYzq9yviQmsR4ATb0IrZNBRAq7x9UBhb+TV+PfdBJT\nDhEl05vc3ssnbrPCuTNiOcLgNeFbpwkuGcuRKnZc8d/KI4RApW//mkHgte8y0YWu\nryUJ8GLFbsLIbjL9uNrizkqRSvOFVU6xddZIMy9vhNkSXJ/UcZhjJY1pXAprffJB\nvei7j+Qi151lRehMCofa6WBmiA4fx+FOVsV2/7R6V2nyAiIJJkEd2nSi5SnzxJrl\nXdaqev3htytmOPvoKWa676ATL/hzfvDaQBEcXd2Ppvy+275W+DKcH0FBbX62xevG\niza3F4ydzxl6NJ8hk8R+dDXSqv1MbRT1ybB5W0k8878XSOjvmiYTDIfyc9acxVJr\nY/cykHipa+te1pOhv7wYPYtZ9orGBV5SGOJm4NrB3K1aJar0RfzxC3ikr7Dyc6Qw\nqDTBU39CluVIQeuQRgwG3MuSxl7zRERDRilGoKb8uY45JzmxWuKxrfwT/478JuHU\n/oTxUFqOl2stKnn7QGTq8z29W+GgBLCXSBxC9epaHM0myFH/FJlniXJfHeytWt0=\n-----END CERTIFICATE-----\n",
+              "-----BEGIN CERTIFICATE-----\nMIIFYjCCBEqgAwIBAgIQd70NbNs2+RrqIQ/E8FjTDTANBgkqhkiG9w0BAQsFADBX\nMQswCQYDVQQGEwJCRTEZMBcGA1UEChMQR2xvYmFsU2lnbiBudi1zYTEQMA4GA1UE\nCxMHUm9vdCBDQTEbMBkGA1UEAxMSR2xvYmFsU2lnbiBSb290IENBMB4XDTIwMDYx\nOTAwMDA0MloXDTI4MDEyODAwMDA0MlowRzELMAkGA1UEBhMCVVMxIjAgBgNVBAoT\nGUdvb2dsZSBUcnVzdCBTZXJ2aWNlcyBMTEMxFDASBgNVBAMTC0dUUyBSb290IFIx\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAthECix7joXebO9y/lD63\nladAPKH9gvl9MgaCcfb2jH/76Nu8ai6Xl6OMS/kr9rH5zoQdsfnFl97vufKj6bwS\niV6nqlKr+CMny6SxnGPb15l+8Ape62im9MZaRw1NEDPjTrETo8gYbEvs/AmQ351k\nKSUjB6G00j0uYODP0gmHu81I8E3CwnqIiru6z1kZ1q+PsAewnjHxgsHA3y6mbWwZ\nDrXYfiYaRQM9sHmklCitD38m5agI/pboPGiUU+6DOogrFZYJsuB6jC511pzrp1Zk\nj5ZPaK49l8KEj8C8QMALXL32h7M1bKwYUH+E4EzNktMg6TO8UpmvMrUpsyUqtEj5\ncuHKZPfmghCN6J3Cioj6OGaK/GP5Afl4/Xtcd/p2h/rs37EOeZVXtL0m79YB0esW\nCruOC7XFxYpVq9Os6pFLKcwZpDIlTirxZUTQAs6qzkm06p98g7BAe+dDq6dso499\niYH6TKX/1Y7DzkvgtdizjkXPdsDtQCv9Uw+wp9U7DbGKogPeMa3Md+pvez7W35Ei\nEua++tgy/BBjFFFy3l3WFpO9KWgz7zpm7AeKJt8T11dleCfeXkkUAKIAf5qoIbap\nsZWwpbkNFhHax2xIPEDgfg1azVY80ZcFuctL7TlLnMQ/0lUTbiSw1nH69MG6zO0b\n9f6BQdgAmD06yK56mDcYBZUCAwEAAaOCATgwggE0MA4GA1UdDwEB/wQEAwIBhjAP\nBgNVHRMBAf8EBTADAQH/MB0GA1UdDgQWBBTkrysmcRorSCeFL1JmLO/wiRNxPjAf\nBgNVHSMEGDAWgBRge2YaRQ2XyolQL30EzTSo//z9SzBgBggrBgEFBQcBAQRUMFIw\nJQYIKwYBBQUHMAGGGWh0dHA6Ly9vY3NwLnBraS5nb29nL2dzcjEwKQYIKwYBBQUH\nMAKGHWh0dHA6Ly9wa2kuZ29vZy9nc3IxL2dzcjEuY3J0MDIGA1UdHwQrMCkwJ6Al\noCOGIWh0dHA6Ly9jcmwucGtpLmdvb2cvZ3NyMS9nc3IxLmNybDA7BgNVHSAENDAy\nMAgGBmeBDAECATAIBgZngQwBAgIwDQYLKwYBBAHWeQIFAwIwDQYLKwYBBAHWeQIF\nAwMwDQYJKoZIhvcNAQELBQADggEBADSkHrEoo9C0dhemMXoh6dFSPsjbdBZBiLg9\nNR3t5P+T4Vxfq7vqfM/b5A3Ri1fyJm9bvhdGaJQ3b2t6yMAYN/olUazsaL+yyEn9\nWprKASOshIArAoyZl+tJaox118fessmXn1hIVw41oeQa1v1vg4Fv74zPl6/AhSrw\n9U5pCZEt4Wi4wStz6dTZ/CLANx8LZh1J7QJVj2fhMtfTJr9w4z30Z209fOU0iOMy\n+qduBmpvvYuR7hZL6Dupszfnw0Skfths18dG9ZKb59UhvmaSGZRVbNQpsg3BZlvi\nd0lIKO2d1xozclOzgjXPYovJJIultzkMu34qQb9Sz/yilrbCgj8=\n-----END CERTIFICATE-----\n"
+            ],
+            "versions": [
+              "TLSv1",
+              "-SSLv2",
+              "-SSLv3",
+              "TLSv1.1",
+              "TLSv1.2",
+              "TLSv1.3"
+            ],
+            "acceptable_cas": [],
+            "alpn": [],
+            "cert": {
+              "sig_alg": "sha256WithRSAEncryption",
+              "issued": "20250812143125Z",
+              "expires": "20251021143124Z",
+              "pubkey": {
+                "bits": 2048,
+                "type": "rsa"
+              },
+              "version": 2,
+              "extensions": [
+                {
+                  "critical": true,
+                  "data": "\\x03\\x02\\x05\\xa0",
+                  "name": "keyUsage"
+                },
+                {
+                  "data": "0\\n\\x06\\x08+\\x06\\x01\\x05\\x05\\x07\\x03\\x01",
+                  "name": "extendedKeyUsage"
+                },
+                {
+                  "critical": true,
+                  "data": "0\\x00",
+                  "name": "basicConstraints"
+                },
+                {
+                  "data": "\\x04\\x14\\xfc\\xa6$&q\\xd4\\x9a/w\\xe7((lA\\x88\\xaa,\\x81g\\x17",
+                  "name": "subjectKeyIdentifier"
+                },
+                {
+                  "data": "0\\x16\\x80\\x14\\xde\\x1b\\x1e\\xedy\\x15\\xd4>7$\\xc3!\\xbb\\xec49mB\\xb20",
+                  "name": "authorityKeyIdentifier"
+                },
+                {
+                  "data": "0J0!\\x06\\x08+\\x06\\x01\\x05\\x05\\x070\\x01\\x86\\x15http://o.pki.goog/wr20%\\x06\\x08+\\x06\\x01\\x05\\x05\\x070\\x02\\x86\\x19http://i.pki.goog/wr2.crt",
+                  "name": "authorityInfoAccess"
+                },
+                {
+                  "data": "0\\x82\\x01\\xb0\\x82\\x11*.googlevideo.com\\x82\\x14*.a1.googlevideo.com\\x82\\x16*.a1.googlevads-cn.com\\x82\\t*.bdn.dev\\x82\\x15*.origin-test.bdn.dev\\x82\\'*.c.doc-0-0-sj.sj.googleusercontent.com\\x82\\x0c*.c.2mdn.net\\x82\\x0f*.c.2mdn-cn.net\\x82\\x15*.dai.googlevideo.com\\x82\\x17*.dai.googlevads-cn.com\\x82\\x0f*.googlezip.net\\x82\\n*.gvt1.com\\x82\\r*.gvt1-cn.com\\x82\\x17*.offline-maps.gvt1.com\\x82\\x0f*.snap.gvt1.com\\x82\\x12*.snap.gvt1-cn.com\\x82\\x11*.gcpcdn.gvt1.com\\x82\\x13xn--ngstr-lra8j.com\\x82\\x15*.xn--ngstr-lra8j.com\\x82\\x0bi.ytimg.com\\x82\\x1dplay-lh.googleusercontent.com",
+                  "name": "subjectAltName"
+                },
+                {
+                  "data": "0\\n0\\x08\\x06\\x06g\\x81\\x0c\\x01\\x02\\x01",
+                  "name": "certificatePolicies"
+                },
+                {
+                  "data": "0-0+\\xa0)\\xa0\\'\\x86%http://c.pki.goog/wr2/75r4ZyA3vA0.crl",
+                  "name": "crlDistributionPoints"
+                },
+                {
+                  "data": "\\x04\\x81\\xf2\\x00\\xf0\\x00v\\x00\\xdd\\xdc\\xca4\\x95\\xd7\\xe1\\x16\\x05\\xe7\\x952\\xfa\\xc7\\x9f\\xf8=\\x1cP\\xdf\\xdb\\x00:\\x14\\x12v\\n,\\xac\\xbb\\xc8*\\x00\\x00\\x01\\x98\\x9e\\xe8d\\xf5\\x00\\x00\\x04\\x03\\x00G0E\\x02 &\\xa7,\\x9a\\x01 .|\\xe3\\xe6V\\x13@A\\xb5\\xc4\\x98<\\x90\\xd1|f\\x83J\\xbd\\xd4X\\xcc\\x9b1\\\\V\\x02!\\x00\\xaeC\\t\\xdc\\x81\\x13\\xca\\x04\\\\\\xefr\\xea})\\x98\\x9f\\x05\\x9bk\\x02\\x01\\x90\\xfa<g-\\x03\\x12\\xf6\\xa9\\xe5\\x14\\x00v\\x00\\xcc\\xfb\\x0fj\\x85q\\te\\xfe\\x95\\x9bS\\xce\\xe9\\xb2|\"\\xe9\\x85\\\\\\r\\x97\\x8d\\xb6\\xa9~T\\xc0\\xfeL\\r\\xb0\\x00\\x00\\x01\\x98\\x9e\\xe8i\\xe1\\x00\\x00\\x04\\x03\\x00G0E\\x02 GK\\x8a5\\xc3z\\x9a~\\xce\\x96\\xbbO\\xb8M`\\x1aP\\x84[\\xde\\'#$\\xa1\\x88\\xbcC\\x9doB\\x87<\\x02!\\x00\\x88\\xc3\\x99\\x97\\xf5L\\xb3\\xd9\\xd0\\x08\\xa2\\xfe\\xa8\\x01J\\xf7\\xccm5f\\xb8\\xed\\xc5\\xc4\\xf4\\x8b\\xfd\\xa0lE)\\xfb",
+                  "name": "ct_precert_scts"
+                }
+              ],
+              "fingerprint": {
+                "sha256": "377f443e6d9764d7b18d511414f3fb5317cbe2c93dd7644eab9c48dfd613f22a",
+                "sha1": "9dc0de416425d1ff9ed54cf768e8f77ac9fc79f3"
+              },
+              "serial": 340199106469407719803516190811139892895,
+              "issuer": {
+                "C": "US",
+                "CN": "WR2",
+                "O": "Google Trust Services"
+              },
+              "expired": false,
+              "subject": {
+                "CN": "*.googlevideo.com"
+              }
+            },
+            "cipher": {
+              "version": "TLSv1.3",
+              "bits": 256,
+              "name": "TLS_AES_256_GCM_SHA384"
+            },
+            "trust": {
+              "revoked": false,
+              "browser": null
+            },
+            "handshake_states": [
+              "before SSL initialization",
+              "SSLv3/TLS write client hello",
+              "SSLv3/TLS read server hello",
+              "TLSv1.3 read encrypted extensions",
+              "SSLv3/TLS read server certificate",
+              "TLSv1.3 read server certificate verify",
+              "SSLv3/TLS read finished",
+              "SSLv3/TLS write change cipher spec",
+              "SSLv3/TLS write finished",
+              "SSL negotiation finished successfully"
+            ],
+            "ja3s": "66e33336e3e99f75410126f42d44cc81",
+            "ocsp": {}
+          },
+          "hostnames": [
+            "i.ytimg.com",
+            "play-lh.googleusercontent.com",
+            "cache.google.com",
+            "xn--ngstr-lra8j.com"
+          ],
+          "location": {
+            "city": "Buz\u0103u",
+            "region_code": "BZ",
+            "area_code": null,
+            "longitude": 26.83333,
+            "latitude": 45.15,
+            "country_code": "RO",
+            "country_name": "Romania"
+          },
+          "ip": 1451194000,
+          "domains": [
+            "ytimg.com",
+            "googleusercontent.com",
+            "google.com",
+            "xn--ngstr-lra8j.com"
+          ],
+          "org": "Google Cache",
+          "data": "HTTP/1.1 404 Not Found\r\nDate: Sun, 31 Aug 2025 15:25:04 GMT\r\nContent-Type: text/html; charset=UTF-8\r\nServer: gvs 1.0\r\nContent-Length: 1561\r\nX-XSS-Protection: 0\r\nX-Frame-Options: SAMEORIGIN\r\n\r\n",
+          "port": 443,
+          "ip_str": "86.127.118.144"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:24:28.074195",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "c4a1c68a139ae1a35b7fac13d0f8d67ac84192ff",
+            "options": {},
+            "module": "auto",
+            "id": "ad86d3d7-f004-4a2d-963b-da2505fbf54d"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-156.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579676,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 8319,
+          "ip_str": "104.133.128.156"
+        },
+        {
+          "hash": -9609416,
+          "asn": "AS4766",
+          "http": {
+            "status": 404,
+            "robots_hash": -871861326,
+            "redirects": [],
+            "title_hash": -528944788,
+            "securitytxt": null,
+            "title": "Error 404 (Not Found)!!1",
+            "sitemap_hash": null,
+            "robots": "User-agent: *\nDisallow: /",
+            "dom_hash": 592782032,
+            "headers_hash": 1164103235,
+            "host": "220.122.1.146",
+            "html": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That\u2019s an error.</ins>\n  <p>The requested URL <code>/</code> was not found on this server.  <ins>That\u2019s all we know.</ins>\n",
+            "server_hash": 789017673,
+            "location": "/",
+            "securitytxt_hash": null,
+            "server": "gvs 1.0",
+            "sitemap": null,
+            "html_hash": 1735991695
+          },
+          "os": null,
+          "timestamp": "2025-08-31T15:24:01.954383",
+          "isp": "Korea Telecom",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "https",
+            "ptr": true,
+            "options": {},
+            "id": "aa410102-e066-4371-9a1d-96d2660eb17e",
+            "crawler": "a519a67dafc8678bf6ec9bfd5fbcd192b0a275c6"
+          },
+          "ssl": {
+            "chain_sha256": [
+              "377f443e6d9764d7b18d511414f3fb5317cbe2c93dd7644eab9c48dfd613f22a",
+              "e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4",
+              "3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"
+            ],
+            "jarm": "29d3fd00029d29d21c42d43d00041da8f4179a47d9a9b5925b8832f26a448a",
+            "tlsext": [
+              {
+                "id": 51,
+                "name": "key_share"
+              },
+              {
+                "id": 43,
+                "name": "supported_versions"
+              }
+            ],
+            "chain": [
+              "-----BEGIN CERTIFICATE-----\nMIIGyzCCBbOgAwIBAgIRAP/v9vFbfVuYCmBLdZ9cZp8wDQYJKoZIhvcNAQELBQAw\nOzELMAkGA1UEBhMCVVMxHjAcBgNVBAoTFUdvb2dsZSBUcnVzdCBTZXJ2aWNlczEM\nMAoGA1UEAxMDV1IyMB4XDTI1MDgxMjE0MzEyNVoXDTI1MTAyMTE0MzEyNFowHDEa\nMBgGA1UEAwwRKi5nb29nbGV2aWRlby5jb20wggEiMA0GCSqGSIb3DQEBAQUAA4IB\nDwAwggEKAoIBAQCrKuB6zUCCMPv88PCT0cYbCRcxEiyqIJ4D6latN7W4EieS23bB\nYvKUyxVAhaBrCyvxhlIPZIr/c97uIK7qMPtmhV9xLpP1EOrMC4TE0DFkIhjWpIRY\nYg02MFmliA5vi/RFQU4gvVGjFlNd0KkoOb99E0kaJ3t99p4fic4wquJuZNhmXLnk\nd78AjbnUVTPD6BnmD0hSoJjdKXAQg/zf9DYmyM8ZUcrcFU81roOBfWoet8ixDz4D\n2cMi6bFmeAruhScHFS4oXb6iIxp0Z7yOBiubaNgGxVXtxPn1eCGcAhuQbId0z/Js\nk2C+C8nEoJavTMq5qNXiyEVjBEeDv3uS8gZ7AgMBAAGjggPnMIID4zAOBgNVHQ8B\nAf8EBAMCBaAwEwYDVR0lBAwwCgYIKwYBBQUHAwEwDAYDVR0TAQH/BAIwADAdBgNV\nHQ4EFgQU/KYkJnHUmi935ygobEGIqiyBZxcwHwYDVR0jBBgwFoAU3hse7XkV1D43\nJMMhu+w0OW1CsjAwWAYIKwYBBQUHAQEETDBKMCEGCCsGAQUFBzABhhVodHRwOi8v\nby5wa2kuZ29vZy93cjIwJQYIKwYBBQUHMAKGGWh0dHA6Ly9pLnBraS5nb29nL3dy\nMi5jcnQwggG9BgNVHREEggG0MIIBsIIRKi5nb29nbGV2aWRlby5jb22CFCouYTEu\nZ29vZ2xldmlkZW8uY29tghYqLmExLmdvb2dsZXZhZHMtY24uY29tggkqLmJkbi5k\nZXaCFSoub3JpZ2luLXRlc3QuYmRuLmRldoInKi5jLmRvYy0wLTAtc2ouc2ouZ29v\nZ2xldXNlcmNvbnRlbnQuY29tggwqLmMuMm1kbi5uZXSCDyouYy4ybWRuLWNuLm5l\ndIIVKi5kYWkuZ29vZ2xldmlkZW8uY29tghcqLmRhaS5nb29nbGV2YWRzLWNuLmNv\nbYIPKi5nb29nbGV6aXAubmV0ggoqLmd2dDEuY29tgg0qLmd2dDEtY24uY29tghcq\nLm9mZmxpbmUtbWFwcy5ndnQxLmNvbYIPKi5zbmFwLmd2dDEuY29tghIqLnNuYXAu\nZ3Z0MS1jbi5jb22CESouZ2NwY2RuLmd2dDEuY29tghN4bi0tbmdzdHItbHJhOGou\nY29tghUqLnhuLS1uZ3N0ci1scmE4ai5jb22CC2kueXRpbWcuY29tgh1wbGF5LWxo\nLmdvb2dsZXVzZXJjb250ZW50LmNvbTATBgNVHSAEDDAKMAgGBmeBDAECATA2BgNV\nHR8ELzAtMCugKaAnhiVodHRwOi8vYy5wa2kuZ29vZy93cjIvNzVyNFp5QTN2QTAu\nY3JsMIIBBAYKKwYBBAHWeQIEAgSB9QSB8gDwAHYA3dzKNJXX4RYF55Uy+sef+D0c\nUN/bADoUEnYKLKy7yCoAAAGYnuhk9QAABAMARzBFAiAmpyyaASAufOPmVhNAQbXE\nmDyQ0Xxmg0q91FjMmzFcVgIhAK5DCdyBE8oEXO9y6n0pmJ8Fm2sCAZD6PGctAxL2\nqeUUAHYAzPsPaoVxCWX+lZtTzumyfCLphVwNl422qX5UwP5MDbAAAAGYnuhp4QAA\nBAMARzBFAiBHS4o1w3qafs6Wu0+4TWAaUIRb3icjJKGIvEOdb0KHPAIhAIjDmZf1\nTLPZ0Aii/qgBSvfMbTVmuO3FxPSL/aBsRSn7MA0GCSqGSIb3DQEBCwUAA4IBAQCP\negyLr4V5In/b9rTeEledcYer8ZzW8VuzwyNWUZbkgLJMDxN6t0DzizWyXL/MiP0H\n+MVAQ2odrkNc0vxDaa7dggCL1C163eFX5Bwk155AB7B+Z4nD9e1C3W8XZEeUj2Mb\npiTPAWnr8Dj5dD+bYkRqhRqwXaLHGvQv6EkyqUXUMqDiT+1r4dOEBPbXwBwqvxPl\nZYoZdpV9ZlF8ljP7PAOJEZSxowuHQRXVOKhFADx2wJOjdBOfyQGwif0xt8XtRfR8\n88q8JDTZauuagm4pPNzvGrvAGBhY67C/0aBhlOEuVOEEPuLE8X6WBUIlaLBxWPZG\nv5iMzTaOotnSwU97O8cg\n-----END CERTIFICATE-----\n",
+              "-----BEGIN CERTIFICATE-----\nMIIFCzCCAvOgAwIBAgIQf/AFoHxM3tEArZ1mpRB7mDANBgkqhkiG9w0BAQsFADBH\nMQswCQYDVQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExM\nQzEUMBIGA1UEAxMLR1RTIFJvb3QgUjEwHhcNMjMxMjEzMDkwMDAwWhcNMjkwMjIw\nMTQwMDAwWjA7MQswCQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNl\ncnZpY2VzMQwwCgYDVQQDEwNXUjIwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEK\nAoIBAQCp/5x/RR5wqFOfytnlDd5GV1d9vI+aWqxG8YSau5HbyfsvAfuSCQAWXqAc\n+MGr+XgvSszYhaLYWTwO0xj7sfUkDSbutltkdnwUxy96zqhMt/TZCPzfhyM1IKji\naeKMTj+xWfpgoh6zySBTGYLKNlNtYE3pAJH8do1cCA8Kwtzxc2vFE24KT3rC8gIc\nLrRjg9ox9i11MLL7q8Ju26nADrn5Z9TDJVd06wW06Y613ijNzHoU5HEDy01hLmFX\nxRmpC5iEGuh5KdmyjS//V2pm4M6rlagplmNwEmceOuHbsCFx13ye/aoXbv4r+zgX\nFNFmp6+atXDMyGOBOozAKql2N87jAgMBAAGjgf4wgfswDgYDVR0PAQH/BAQDAgGG\nMB0GA1UdJQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjASBgNVHRMBAf8ECDAGAQH/\nAgEAMB0GA1UdDgQWBBTeGx7teRXUPjckwyG77DQ5bUKyMDAfBgNVHSMEGDAWgBTk\nrysmcRorSCeFL1JmLO/wiRNxPjA0BggrBgEFBQcBAQQoMCYwJAYIKwYBBQUHMAKG\nGGh0dHA6Ly9pLnBraS5nb29nL3IxLmNydDArBgNVHR8EJDAiMCCgHqAchhpodHRw\nOi8vYy5wa2kuZ29vZy9yL3IxLmNybDATBgNVHSAEDDAKMAgGBmeBDAECATANBgkq\nhkiG9w0BAQsFAAOCAgEARXWL5R87RBOWGqtY8TXJbz3S0DNKhjO6V1FP7sQ02hYS\nTL8Tnw3UVOlIecAwPJQl8hr0ujKUtjNyC4XuCRElNJThb0Lbgpt7fyqaqf9/qdLe\nSiDLs/sDA7j4BwXaWZIvGEaYzq9yviQmsR4ATb0IrZNBRAq7x9UBhb+TV+PfdBJT\nDhEl05vc3ssnbrPCuTNiOcLgNeFbpwkuGcuRKnZc8d/KI4RApW//mkHgte8y0YWu\nryUJ8GLFbsLIbjL9uNrizkqRSvOFVU6xddZIMy9vhNkSXJ/UcZhjJY1pXAprffJB\nvei7j+Qi151lRehMCofa6WBmiA4fx+FOVsV2/7R6V2nyAiIJJkEd2nSi5SnzxJrl\nXdaqev3htytmOPvoKWa676ATL/hzfvDaQBEcXd2Ppvy+275W+DKcH0FBbX62xevG\niza3F4ydzxl6NJ8hk8R+dDXSqv1MbRT1ybB5W0k8878XSOjvmiYTDIfyc9acxVJr\nY/cykHipa+te1pOhv7wYPYtZ9orGBV5SGOJm4NrB3K1aJar0RfzxC3ikr7Dyc6Qw\nqDTBU39CluVIQeuQRgwG3MuSxl7zRERDRilGoKb8uY45JzmxWuKxrfwT/478JuHU\n/oTxUFqOl2stKnn7QGTq8z29W+GgBLCXSBxC9epaHM0myFH/FJlniXJfHeytWt0=\n-----END CERTIFICATE-----\n",
+              "-----BEGIN CERTIFICATE-----\nMIIFYjCCBEqgAwIBAgIQd70NbNs2+RrqIQ/E8FjTDTANBgkqhkiG9w0BAQsFADBX\nMQswCQYDVQQGEwJCRTEZMBcGA1UEChMQR2xvYmFsU2lnbiBudi1zYTEQMA4GA1UE\nCxMHUm9vdCBDQTEbMBkGA1UEAxMSR2xvYmFsU2lnbiBSb290IENBMB4XDTIwMDYx\nOTAwMDA0MloXDTI4MDEyODAwMDA0MlowRzELMAkGA1UEBhMCVVMxIjAgBgNVBAoT\nGUdvb2dsZSBUcnVzdCBTZXJ2aWNlcyBMTEMxFDASBgNVBAMTC0dUUyBSb290IFIx\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAthECix7joXebO9y/lD63\nladAPKH9gvl9MgaCcfb2jH/76Nu8ai6Xl6OMS/kr9rH5zoQdsfnFl97vufKj6bwS\niV6nqlKr+CMny6SxnGPb15l+8Ape62im9MZaRw1NEDPjTrETo8gYbEvs/AmQ351k\nKSUjB6G00j0uYODP0gmHu81I8E3CwnqIiru6z1kZ1q+PsAewnjHxgsHA3y6mbWwZ\nDrXYfiYaRQM9sHmklCitD38m5agI/pboPGiUU+6DOogrFZYJsuB6jC511pzrp1Zk\nj5ZPaK49l8KEj8C8QMALXL32h7M1bKwYUH+E4EzNktMg6TO8UpmvMrUpsyUqtEj5\ncuHKZPfmghCN6J3Cioj6OGaK/GP5Afl4/Xtcd/p2h/rs37EOeZVXtL0m79YB0esW\nCruOC7XFxYpVq9Os6pFLKcwZpDIlTirxZUTQAs6qzkm06p98g7BAe+dDq6dso499\niYH6TKX/1Y7DzkvgtdizjkXPdsDtQCv9Uw+wp9U7DbGKogPeMa3Md+pvez7W35Ei\nEua++tgy/BBjFFFy3l3WFpO9KWgz7zpm7AeKJt8T11dleCfeXkkUAKIAf5qoIbap\nsZWwpbkNFhHax2xIPEDgfg1azVY80ZcFuctL7TlLnMQ/0lUTbiSw1nH69MG6zO0b\n9f6BQdgAmD06yK56mDcYBZUCAwEAAaOCATgwggE0MA4GA1UdDwEB/wQEAwIBhjAP\nBgNVHRMBAf8EBTADAQH/MB0GA1UdDgQWBBTkrysmcRorSCeFL1JmLO/wiRNxPjAf\nBgNVHSMEGDAWgBRge2YaRQ2XyolQL30EzTSo//z9SzBgBggrBgEFBQcBAQRUMFIw\nJQYIKwYBBQUHMAGGGWh0dHA6Ly9vY3NwLnBraS5nb29nL2dzcjEwKQYIKwYBBQUH\nMAKGHWh0dHA6Ly9wa2kuZ29vZy9nc3IxL2dzcjEuY3J0MDIGA1UdHwQrMCkwJ6Al\noCOGIWh0dHA6Ly9jcmwucGtpLmdvb2cvZ3NyMS9nc3IxLmNybDA7BgNVHSAENDAy\nMAgGBmeBDAECATAIBgZngQwBAgIwDQYLKwYBBAHWeQIFAwIwDQYLKwYBBAHWeQIF\nAwMwDQYJKoZIhvcNAQELBQADggEBADSkHrEoo9C0dhemMXoh6dFSPsjbdBZBiLg9\nNR3t5P+T4Vxfq7vqfM/b5A3Ri1fyJm9bvhdGaJQ3b2t6yMAYN/olUazsaL+yyEn9\nWprKASOshIArAoyZl+tJaox118fessmXn1hIVw41oeQa1v1vg4Fv74zPl6/AhSrw\n9U5pCZEt4Wi4wStz6dTZ/CLANx8LZh1J7QJVj2fhMtfTJr9w4z30Z209fOU0iOMy\n+qduBmpvvYuR7hZL6Dupszfnw0Skfths18dG9ZKb59UhvmaSGZRVbNQpsg3BZlvi\nd0lIKO2d1xozclOzgjXPYovJJIultzkMu34qQb9Sz/yilrbCgj8=\n-----END CERTIFICATE-----\n"
+            ],
+            "versions": [
+              "TLSv1",
+              "-SSLv2",
+              "-SSLv3",
+              "TLSv1.1",
+              "TLSv1.2",
+              "TLSv1.3"
+            ],
+            "acceptable_cas": [],
+            "alpn": [],
+            "cert": {
+              "sig_alg": "sha256WithRSAEncryption",
+              "issued": "20250812143125Z",
+              "expires": "20251021143124Z",
+              "pubkey": {
+                "bits": 2048,
+                "type": "rsa"
+              },
+              "version": 2,
+              "extensions": [
+                {
+                  "critical": true,
+                  "data": "\\x03\\x02\\x05\\xa0",
+                  "name": "keyUsage"
+                },
+                {
+                  "data": "0\\n\\x06\\x08+\\x06\\x01\\x05\\x05\\x07\\x03\\x01",
+                  "name": "extendedKeyUsage"
+                },
+                {
+                  "critical": true,
+                  "data": "0\\x00",
+                  "name": "basicConstraints"
+                },
+                {
+                  "data": "\\x04\\x14\\xfc\\xa6$&q\\xd4\\x9a/w\\xe7((lA\\x88\\xaa,\\x81g\\x17",
+                  "name": "subjectKeyIdentifier"
+                },
+                {
+                  "data": "0\\x16\\x80\\x14\\xde\\x1b\\x1e\\xedy\\x15\\xd4>7$\\xc3!\\xbb\\xec49mB\\xb20",
+                  "name": "authorityKeyIdentifier"
+                },
+                {
+                  "data": "0J0!\\x06\\x08+\\x06\\x01\\x05\\x05\\x070\\x01\\x86\\x15http://o.pki.goog/wr20%\\x06\\x08+\\x06\\x01\\x05\\x05\\x070\\x02\\x86\\x19http://i.pki.goog/wr2.crt",
+                  "name": "authorityInfoAccess"
+                },
+                {
+                  "data": "0\\x82\\x01\\xb0\\x82\\x11*.googlevideo.com\\x82\\x14*.a1.googlevideo.com\\x82\\x16*.a1.googlevads-cn.com\\x82\\t*.bdn.dev\\x82\\x15*.origin-test.bdn.dev\\x82\\'*.c.doc-0-0-sj.sj.googleusercontent.com\\x82\\x0c*.c.2mdn.net\\x82\\x0f*.c.2mdn-cn.net\\x82\\x15*.dai.googlevideo.com\\x82\\x17*.dai.googlevads-cn.com\\x82\\x0f*.googlezip.net\\x82\\n*.gvt1.com\\x82\\r*.gvt1-cn.com\\x82\\x17*.offline-maps.gvt1.com\\x82\\x0f*.snap.gvt1.com\\x82\\x12*.snap.gvt1-cn.com\\x82\\x11*.gcpcdn.gvt1.com\\x82\\x13xn--ngstr-lra8j.com\\x82\\x15*.xn--ngstr-lra8j.com\\x82\\x0bi.ytimg.com\\x82\\x1dplay-lh.googleusercontent.com",
+                  "name": "subjectAltName"
+                },
+                {
+                  "data": "0\\n0\\x08\\x06\\x06g\\x81\\x0c\\x01\\x02\\x01",
+                  "name": "certificatePolicies"
+                },
+                {
+                  "data": "0-0+\\xa0)\\xa0\\'\\x86%http://c.pki.goog/wr2/75r4ZyA3vA0.crl",
+                  "name": "crlDistributionPoints"
+                },
+                {
+                  "data": "\\x04\\x81\\xf2\\x00\\xf0\\x00v\\x00\\xdd\\xdc\\xca4\\x95\\xd7\\xe1\\x16\\x05\\xe7\\x952\\xfa\\xc7\\x9f\\xf8=\\x1cP\\xdf\\xdb\\x00:\\x14\\x12v\\n,\\xac\\xbb\\xc8*\\x00\\x00\\x01\\x98\\x9e\\xe8d\\xf5\\x00\\x00\\x04\\x03\\x00G0E\\x02 &\\xa7,\\x9a\\x01 .|\\xe3\\xe6V\\x13@A\\xb5\\xc4\\x98<\\x90\\xd1|f\\x83J\\xbd\\xd4X\\xcc\\x9b1\\\\V\\x02!\\x00\\xaeC\\t\\xdc\\x81\\x13\\xca\\x04\\\\\\xefr\\xea})\\x98\\x9f\\x05\\x9bk\\x02\\x01\\x90\\xfa<g-\\x03\\x12\\xf6\\xa9\\xe5\\x14\\x00v\\x00\\xcc\\xfb\\x0fj\\x85q\\te\\xfe\\x95\\x9bS\\xce\\xe9\\xb2|\"\\xe9\\x85\\\\\\r\\x97\\x8d\\xb6\\xa9~T\\xc0\\xfeL\\r\\xb0\\x00\\x00\\x01\\x98\\x9e\\xe8i\\xe1\\x00\\x00\\x04\\x03\\x00G0E\\x02 GK\\x8a5\\xc3z\\x9a~\\xce\\x96\\xbbO\\xb8M`\\x1aP\\x84[\\xde\\'#$\\xa1\\x88\\xbcC\\x9doB\\x87<\\x02!\\x00\\x88\\xc3\\x99\\x97\\xf5L\\xb3\\xd9\\xd0\\x08\\xa2\\xfe\\xa8\\x01J\\xf7\\xccm5f\\xb8\\xed\\xc5\\xc4\\xf4\\x8b\\xfd\\xa0lE)\\xfb",
+                  "name": "ct_precert_scts"
+                }
+              ],
+              "fingerprint": {
+                "sha256": "377f443e6d9764d7b18d511414f3fb5317cbe2c93dd7644eab9c48dfd613f22a",
+                "sha1": "9dc0de416425d1ff9ed54cf768e8f77ac9fc79f3"
+              },
+              "serial": 340199106469407719803516190811139892895,
+              "issuer": {
+                "C": "US",
+                "CN": "WR2",
+                "O": "Google Trust Services"
+              },
+              "expired": false,
+              "subject": {
+                "CN": "*.googlevideo.com"
+              }
+            },
+            "cipher": {
+              "version": "TLSv1.3",
+              "bits": 256,
+              "name": "TLS_AES_256_GCM_SHA384"
+            },
+            "trust": {
+              "revoked": false,
+              "browser": null
+            },
+            "handshake_states": [
+              "before SSL initialization",
+              "SSLv3/TLS write client hello",
+              "SSLv3/TLS read server hello",
+              "TLSv1.3 read encrypted extensions",
+              "SSLv3/TLS read server certificate",
+              "TLSv1.3 read server certificate verify",
+              "SSLv3/TLS read finished",
+              "SSLv3/TLS write change cipher spec",
+              "SSLv3/TLS write finished",
+              "SSL negotiation finished successfully"
+            ],
+            "ja3s": "66e33336e3e99f75410126f42d44cc81",
+            "ocsp": {}
+          },
+          "hostnames": [
+            "i.ytimg.com",
+            "play-lh.googleusercontent.com",
+            "cache.google.com",
+            "xn--ngstr-lra8j.com"
+          ],
+          "location": {
+            "city": "Daegu",
+            "region_code": "27",
+            "area_code": null,
+            "longitude": 128.59111,
+            "latitude": 35.87028,
+            "country_code": "KR",
+            "country_name": "Korea, Republic of"
+          },
+          "ip": 3698983314,
+          "domains": [
+            "ytimg.com",
+            "googleusercontent.com",
+            "google.com",
+            "xn--ngstr-lra8j.com"
+          ],
+          "org": "Korea Telecom",
+          "data": "HTTP/1.1 404 Not Found\r\nDate: Sun, 31 Aug 2025 15:24:01 GMT\r\nContent-Type: text/html; charset=UTF-8\r\nServer: gvs 1.0\r\nContent-Length: 1561\r\nX-XSS-Protection: 0\r\nX-Frame-Options: SAMEORIGIN\r\n\r\n",
+          "port": 443,
+          "ip_str": "220.122.1.146"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:23:58.846169",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "module": "https-simple-new",
+            "ptr": true,
+            "options": {},
+            "id": "19922181-a06b-459f-be83-5c8b09c3ba98",
+            "crawler": "1e4769fde0b9dbe1f84ba3a427cb5b0e415246c1"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-125.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579645,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 2376,
+          "ip_str": "104.133.128.125"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:23:49.495606",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "c4a1c68a139ae1a35b7fac13d0f8d67ac84192ff",
+            "options": {},
+            "module": "auto",
+            "id": "214436b8-71ea-40ee-b946-dfad7ee014f6"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-36.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579556,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 30000,
+          "ip_str": "104.133.128.36"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:23:40.693636",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "fdaad882f8a471cb097e14103f21131c697292fd",
+            "options": {},
+            "module": "auto",
+            "id": "00bf3351-cd85-4114-96bb-15149047f54f"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-5.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579525,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 8595,
+          "ip_str": "104.133.128.5"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:23:23.895988",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "7b501725715d33cda563c0465bb3001da0cfdd2c",
+            "options": {},
+            "module": "auto",
+            "id": "b8a4a6d9-613d-4b3f-98ff-28d4be98e0b2"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-158.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579678,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 8868,
+          "ip_str": "104.133.128.158"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:23:04.153130",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "183aedde9594e3d49e91570009c85867172c71c6",
+            "options": {},
+            "module": "auto",
+            "id": "d4f9be01-7871-4c68-ab66-bb4e5410ffe6"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-193.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579713,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 44365,
+          "ip_str": "104.133.128.193"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:22:57.091074",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "c40ecb870c7d5b814ace96f62bd23f255aa42576",
+            "options": {},
+            "module": "auto",
+            "id": "b89633df-dd78-48ec-82da-d891e82c3b04"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-73.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579593,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 6544,
+          "ip_str": "104.133.128.73"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:22:55.530496",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "module": "http-simple-new",
+            "ptr": true,
+            "options": {},
+            "id": "71d61edc-5f12-4f22-a87c-8245085e625a",
+            "crawler": "308515b6113c0645034fb8122d0ff0d5194e7e72"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-197.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579717,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 8086,
+          "ip_str": "104.133.128.197"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:22:05.029995",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "c4a1c68a139ae1a35b7fac13d0f8d67ac84192ff",
+            "options": {},
+            "module": "auto",
+            "id": "545fbd00-bd5c-4258-b7b7-9b6189b46ad0"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-247.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579767,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 1366,
+          "ip_str": "104.133.128.247"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:21:56.079851",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "248a1f8d-3d6e-4b1a-99fb-f465079a7910",
+            "crawler": "1e4769fde0b9dbe1f84ba3a427cb5b0e415246c1"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-116.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579636,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 6666,
+          "ip_str": "104.133.128.116"
+        },
+        {
+          "asn": "AS29182",
+          "hash": -1559070892,
+          "os": null,
+          "timestamp": "2025-08-31T15:21:48.457806",
+          "ntp": {
+            "root_delay": 0.012054443359375,
+            "clock_offset": -0.06393289566040039,
+            "version": 3,
+            "precision": -25,
+            "monlist": null,
+            "delay": 0.3104381561279297,
+            "leap": 0,
+            "reftime": 1756652922.178072,
+            "root_dispersion": 0.029327392578125,
+            "stratum": 2,
+            "poll": 3,
+            "refid": 1408451741
+          },
+          "isp": "JSC IOT",
+          "transport": "udp",
+          "_shodan": {
+            "region": "na",
+            "module": "ntp",
+            "ptr": true,
+            "options": {},
+            "id": "8da84681-f353-401a-9c12-79a229545d73",
+            "crawler": "49217c0cdcbcebaf23c2979ae16d4eba64180b1f"
+          },
+          "hostnames": [
+            "prod101.google.com"
+          ],
+          "location": {
+            "city": "Moscow",
+            "region_code": "MOW",
+            "area_code": null,
+            "longitude": 37.61556,
+            "latitude": 55.75222,
+            "country_code": "RU",
+            "country_name": "Russian Federation"
+          },
+          "ip": 1504258714,
+          "domains": [
+            "google.com"
+          ],
+          "org": "JSC Datacenter",
+          "data": "NTP\nprotocolversion: 3\nstratum: 2\nleap: 0\nprecision: -25\nrootdelay: 0.0120544433594\nrootdisp: 0.0293273925781\nrefid: 1408451741\nreftime: 3965641722.18\npoll: 3\n\n",
+          "port": 123,
+          "ip_str": "89.169.42.154"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:21:28.018860",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "module": "http-simple-new",
+            "ptr": true,
+            "options": {},
+            "id": "db44b84e-7463-415c-a844-ea905a2c6c4e",
+            "crawler": "308515b6113c0645034fb8122d0ff0d5194e7e72"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-115.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579635,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 1311,
+          "ip_str": "104.133.128.115"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:21:21.737408",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "f472678d3612dae195173796d7fb0bc0646dedc8",
+            "options": {},
+            "module": "auto",
+            "id": "8b9bc617-ed44-447e-8c71-c00ac98f9912"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-23.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579543,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 7700,
+          "ip_str": "104.133.128.23"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:21:18.580421",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "f472678d3612dae195173796d7fb0bc0646dedc8",
+            "options": {},
+            "module": "auto",
+            "id": "07d6a6f8-3850-45f0-80dc-d03886907d8d"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-142.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579662,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 21321,
+          "ip_str": "104.133.128.142"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:21:09.378060",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "ece74baf084aa99e6422133ec0b84bafd391fc44",
+            "options": {},
+            "module": "auto",
+            "id": "90204799-03a5-4ab8-8aae-252b120c27fc"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-163.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579683,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 21254,
+          "ip_str": "104.133.128.163"
+        },
+        {
+          "hash": -1591165616,
+          "asn": "AS7656",
+          "http": {
+            "status": 404,
+            "robots_hash": -871861326,
+            "redirects": [],
+            "title_hash": -528944788,
+            "securitytxt": null,
+            "title": "Error 404 (Not Found)!!1",
+            "sitemap_hash": null,
+            "robots": "User-agent: *\nDisallow: /",
+            "dom_hash": 592782032,
+            "headers_hash": 1164103235,
+            "host": "210.209.18.237",
+            "html": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That\u2019s an error.</ins>\n  <p>The requested URL <code>/</code> was not found on this server.  <ins>That\u2019s all we know.</ins>\n",
+            "server_hash": 789017673,
+            "location": "/",
+            "securitytxt_hash": null,
+            "server": "gvs 1.0",
+            "sitemap": null,
+            "html_hash": 1735991695
+          },
+          "os": null,
+          "timestamp": "2025-08-31T15:21:09.116708",
+          "isp": "Taiwan Network Access Point",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "https",
+            "ptr": true,
+            "options": {},
+            "id": "bc589b24-d801-4bba-b01b-238e8bf0caab",
+            "crawler": "cdd92e2d835a37d2798fa6c7105171f4d214012f"
+          },
+          "ssl": {
+            "chain_sha256": [
+              "377f443e6d9764d7b18d511414f3fb5317cbe2c93dd7644eab9c48dfd613f22a",
+              "e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4",
+              "3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"
+            ],
+            "jarm": "29d3fd00029d29d21c42d43d00041da8f4179a47d9a9b5925b8832f26a448a",
+            "tlsext": [
+              {
+                "id": 51,
+                "name": "key_share"
+              },
+              {
+                "id": 43,
+                "name": "supported_versions"
+              }
+            ],
+            "chain": [
+              "-----BEGIN CERTIFICATE-----\nMIIGyzCCBbOgAwIBAgIRAP/v9vFbfVuYCmBLdZ9cZp8wDQYJKoZIhvcNAQELBQAw\nOzELMAkGA1UEBhMCVVMxHjAcBgNVBAoTFUdvb2dsZSBUcnVzdCBTZXJ2aWNlczEM\nMAoGA1UEAxMDV1IyMB4XDTI1MDgxMjE0MzEyNVoXDTI1MTAyMTE0MzEyNFowHDEa\nMBgGA1UEAwwRKi5nb29nbGV2aWRlby5jb20wggEiMA0GCSqGSIb3DQEBAQUAA4IB\nDwAwggEKAoIBAQCrKuB6zUCCMPv88PCT0cYbCRcxEiyqIJ4D6latN7W4EieS23bB\nYvKUyxVAhaBrCyvxhlIPZIr/c97uIK7qMPtmhV9xLpP1EOrMC4TE0DFkIhjWpIRY\nYg02MFmliA5vi/RFQU4gvVGjFlNd0KkoOb99E0kaJ3t99p4fic4wquJuZNhmXLnk\nd78AjbnUVTPD6BnmD0hSoJjdKXAQg/zf9DYmyM8ZUcrcFU81roOBfWoet8ixDz4D\n2cMi6bFmeAruhScHFS4oXb6iIxp0Z7yOBiubaNgGxVXtxPn1eCGcAhuQbId0z/Js\nk2C+C8nEoJavTMq5qNXiyEVjBEeDv3uS8gZ7AgMBAAGjggPnMIID4zAOBgNVHQ8B\nAf8EBAMCBaAwEwYDVR0lBAwwCgYIKwYBBQUHAwEwDAYDVR0TAQH/BAIwADAdBgNV\nHQ4EFgQU/KYkJnHUmi935ygobEGIqiyBZxcwHwYDVR0jBBgwFoAU3hse7XkV1D43\nJMMhu+w0OW1CsjAwWAYIKwYBBQUHAQEETDBKMCEGCCsGAQUFBzABhhVodHRwOi8v\nby5wa2kuZ29vZy93cjIwJQYIKwYBBQUHMAKGGWh0dHA6Ly9pLnBraS5nb29nL3dy\nMi5jcnQwggG9BgNVHREEggG0MIIBsIIRKi5nb29nbGV2aWRlby5jb22CFCouYTEu\nZ29vZ2xldmlkZW8uY29tghYqLmExLmdvb2dsZXZhZHMtY24uY29tggkqLmJkbi5k\nZXaCFSoub3JpZ2luLXRlc3QuYmRuLmRldoInKi5jLmRvYy0wLTAtc2ouc2ouZ29v\nZ2xldXNlcmNvbnRlbnQuY29tggwqLmMuMm1kbi5uZXSCDyouYy4ybWRuLWNuLm5l\ndIIVKi5kYWkuZ29vZ2xldmlkZW8uY29tghcqLmRhaS5nb29nbGV2YWRzLWNuLmNv\nbYIPKi5nb29nbGV6aXAubmV0ggoqLmd2dDEuY29tgg0qLmd2dDEtY24uY29tghcq\nLm9mZmxpbmUtbWFwcy5ndnQxLmNvbYIPKi5zbmFwLmd2dDEuY29tghIqLnNuYXAu\nZ3Z0MS1jbi5jb22CESouZ2NwY2RuLmd2dDEuY29tghN4bi0tbmdzdHItbHJhOGou\nY29tghUqLnhuLS1uZ3N0ci1scmE4ai5jb22CC2kueXRpbWcuY29tgh1wbGF5LWxo\nLmdvb2dsZXVzZXJjb250ZW50LmNvbTATBgNVHSAEDDAKMAgGBmeBDAECATA2BgNV\nHR8ELzAtMCugKaAnhiVodHRwOi8vYy5wa2kuZ29vZy93cjIvNzVyNFp5QTN2QTAu\nY3JsMIIBBAYKKwYBBAHWeQIEAgSB9QSB8gDwAHYA3dzKNJXX4RYF55Uy+sef+D0c\nUN/bADoUEnYKLKy7yCoAAAGYnuhk9QAABAMARzBFAiAmpyyaASAufOPmVhNAQbXE\nmDyQ0Xxmg0q91FjMmzFcVgIhAK5DCdyBE8oEXO9y6n0pmJ8Fm2sCAZD6PGctAxL2\nqeUUAHYAzPsPaoVxCWX+lZtTzumyfCLphVwNl422qX5UwP5MDbAAAAGYnuhp4QAA\nBAMARzBFAiBHS4o1w3qafs6Wu0+4TWAaUIRb3icjJKGIvEOdb0KHPAIhAIjDmZf1\nTLPZ0Aii/qgBSvfMbTVmuO3FxPSL/aBsRSn7MA0GCSqGSIb3DQEBCwUAA4IBAQCP\negyLr4V5In/b9rTeEledcYer8ZzW8VuzwyNWUZbkgLJMDxN6t0DzizWyXL/MiP0H\n+MVAQ2odrkNc0vxDaa7dggCL1C163eFX5Bwk155AB7B+Z4nD9e1C3W8XZEeUj2Mb\npiTPAWnr8Dj5dD+bYkRqhRqwXaLHGvQv6EkyqUXUMqDiT+1r4dOEBPbXwBwqvxPl\nZYoZdpV9ZlF8ljP7PAOJEZSxowuHQRXVOKhFADx2wJOjdBOfyQGwif0xt8XtRfR8\n88q8JDTZauuagm4pPNzvGrvAGBhY67C/0aBhlOEuVOEEPuLE8X6WBUIlaLBxWPZG\nv5iMzTaOotnSwU97O8cg\n-----END CERTIFICATE-----\n",
+              "-----BEGIN CERTIFICATE-----\nMIIFCzCCAvOgAwIBAgIQf/AFoHxM3tEArZ1mpRB7mDANBgkqhkiG9w0BAQsFADBH\nMQswCQYDVQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExM\nQzEUMBIGA1UEAxMLR1RTIFJvb3QgUjEwHhcNMjMxMjEzMDkwMDAwWhcNMjkwMjIw\nMTQwMDAwWjA7MQswCQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNl\ncnZpY2VzMQwwCgYDVQQDEwNXUjIwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEK\nAoIBAQCp/5x/RR5wqFOfytnlDd5GV1d9vI+aWqxG8YSau5HbyfsvAfuSCQAWXqAc\n+MGr+XgvSszYhaLYWTwO0xj7sfUkDSbutltkdnwUxy96zqhMt/TZCPzfhyM1IKji\naeKMTj+xWfpgoh6zySBTGYLKNlNtYE3pAJH8do1cCA8Kwtzxc2vFE24KT3rC8gIc\nLrRjg9ox9i11MLL7q8Ju26nADrn5Z9TDJVd06wW06Y613ijNzHoU5HEDy01hLmFX\nxRmpC5iEGuh5KdmyjS//V2pm4M6rlagplmNwEmceOuHbsCFx13ye/aoXbv4r+zgX\nFNFmp6+atXDMyGOBOozAKql2N87jAgMBAAGjgf4wgfswDgYDVR0PAQH/BAQDAgGG\nMB0GA1UdJQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjASBgNVHRMBAf8ECDAGAQH/\nAgEAMB0GA1UdDgQWBBTeGx7teRXUPjckwyG77DQ5bUKyMDAfBgNVHSMEGDAWgBTk\nrysmcRorSCeFL1JmLO/wiRNxPjA0BggrBgEFBQcBAQQoMCYwJAYIKwYBBQUHMAKG\nGGh0dHA6Ly9pLnBraS5nb29nL3IxLmNydDArBgNVHR8EJDAiMCCgHqAchhpodHRw\nOi8vYy5wa2kuZ29vZy9yL3IxLmNybDATBgNVHSAEDDAKMAgGBmeBDAECATANBgkq\nhkiG9w0BAQsFAAOCAgEARXWL5R87RBOWGqtY8TXJbz3S0DNKhjO6V1FP7sQ02hYS\nTL8Tnw3UVOlIecAwPJQl8hr0ujKUtjNyC4XuCRElNJThb0Lbgpt7fyqaqf9/qdLe\nSiDLs/sDA7j4BwXaWZIvGEaYzq9yviQmsR4ATb0IrZNBRAq7x9UBhb+TV+PfdBJT\nDhEl05vc3ssnbrPCuTNiOcLgNeFbpwkuGcuRKnZc8d/KI4RApW//mkHgte8y0YWu\nryUJ8GLFbsLIbjL9uNrizkqRSvOFVU6xddZIMy9vhNkSXJ/UcZhjJY1pXAprffJB\nvei7j+Qi151lRehMCofa6WBmiA4fx+FOVsV2/7R6V2nyAiIJJkEd2nSi5SnzxJrl\nXdaqev3htytmOPvoKWa676ATL/hzfvDaQBEcXd2Ppvy+275W+DKcH0FBbX62xevG\niza3F4ydzxl6NJ8hk8R+dDXSqv1MbRT1ybB5W0k8878XSOjvmiYTDIfyc9acxVJr\nY/cykHipa+te1pOhv7wYPYtZ9orGBV5SGOJm4NrB3K1aJar0RfzxC3ikr7Dyc6Qw\nqDTBU39CluVIQeuQRgwG3MuSxl7zRERDRilGoKb8uY45JzmxWuKxrfwT/478JuHU\n/oTxUFqOl2stKnn7QGTq8z29W+GgBLCXSBxC9epaHM0myFH/FJlniXJfHeytWt0=\n-----END CERTIFICATE-----\n",
+              "-----BEGIN CERTIFICATE-----\nMIIFYjCCBEqgAwIBAgIQd70NbNs2+RrqIQ/E8FjTDTANBgkqhkiG9w0BAQsFADBX\nMQswCQYDVQQGEwJCRTEZMBcGA1UEChMQR2xvYmFsU2lnbiBudi1zYTEQMA4GA1UE\nCxMHUm9vdCBDQTEbMBkGA1UEAxMSR2xvYmFsU2lnbiBSb290IENBMB4XDTIwMDYx\nOTAwMDA0MloXDTI4MDEyODAwMDA0MlowRzELMAkGA1UEBhMCVVMxIjAgBgNVBAoT\nGUdvb2dsZSBUcnVzdCBTZXJ2aWNlcyBMTEMxFDASBgNVBAMTC0dUUyBSb290IFIx\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAthECix7joXebO9y/lD63\nladAPKH9gvl9MgaCcfb2jH/76Nu8ai6Xl6OMS/kr9rH5zoQdsfnFl97vufKj6bwS\niV6nqlKr+CMny6SxnGPb15l+8Ape62im9MZaRw1NEDPjTrETo8gYbEvs/AmQ351k\nKSUjB6G00j0uYODP0gmHu81I8E3CwnqIiru6z1kZ1q+PsAewnjHxgsHA3y6mbWwZ\nDrXYfiYaRQM9sHmklCitD38m5agI/pboPGiUU+6DOogrFZYJsuB6jC511pzrp1Zk\nj5ZPaK49l8KEj8C8QMALXL32h7M1bKwYUH+E4EzNktMg6TO8UpmvMrUpsyUqtEj5\ncuHKZPfmghCN6J3Cioj6OGaK/GP5Afl4/Xtcd/p2h/rs37EOeZVXtL0m79YB0esW\nCruOC7XFxYpVq9Os6pFLKcwZpDIlTirxZUTQAs6qzkm06p98g7BAe+dDq6dso499\niYH6TKX/1Y7DzkvgtdizjkXPdsDtQCv9Uw+wp9U7DbGKogPeMa3Md+pvez7W35Ei\nEua++tgy/BBjFFFy3l3WFpO9KWgz7zpm7AeKJt8T11dleCfeXkkUAKIAf5qoIbap\nsZWwpbkNFhHax2xIPEDgfg1azVY80ZcFuctL7TlLnMQ/0lUTbiSw1nH69MG6zO0b\n9f6BQdgAmD06yK56mDcYBZUCAwEAAaOCATgwggE0MA4GA1UdDwEB/wQEAwIBhjAP\nBgNVHRMBAf8EBTADAQH/MB0GA1UdDgQWBBTkrysmcRorSCeFL1JmLO/wiRNxPjAf\nBgNVHSMEGDAWgBRge2YaRQ2XyolQL30EzTSo//z9SzBgBggrBgEFBQcBAQRUMFIw\nJQYIKwYBBQUHMAGGGWh0dHA6Ly9vY3NwLnBraS5nb29nL2dzcjEwKQYIKwYBBQUH\nMAKGHWh0dHA6Ly9wa2kuZ29vZy9nc3IxL2dzcjEuY3J0MDIGA1UdHwQrMCkwJ6Al\noCOGIWh0dHA6Ly9jcmwucGtpLmdvb2cvZ3NyMS9nc3IxLmNybDA7BgNVHSAENDAy\nMAgGBmeBDAECATAIBgZngQwBAgIwDQYLKwYBBAHWeQIFAwIwDQYLKwYBBAHWeQIF\nAwMwDQYJKoZIhvcNAQELBQADggEBADSkHrEoo9C0dhemMXoh6dFSPsjbdBZBiLg9\nNR3t5P+T4Vxfq7vqfM/b5A3Ri1fyJm9bvhdGaJQ3b2t6yMAYN/olUazsaL+yyEn9\nWprKASOshIArAoyZl+tJaox118fessmXn1hIVw41oeQa1v1vg4Fv74zPl6/AhSrw\n9U5pCZEt4Wi4wStz6dTZ/CLANx8LZh1J7QJVj2fhMtfTJr9w4z30Z209fOU0iOMy\n+qduBmpvvYuR7hZL6Dupszfnw0Skfths18dG9ZKb59UhvmaSGZRVbNQpsg3BZlvi\nd0lIKO2d1xozclOzgjXPYovJJIultzkMu34qQb9Sz/yilrbCgj8=\n-----END CERTIFICATE-----\n"
+            ],
+            "versions": [
+              "TLSv1",
+              "-SSLv2",
+              "-SSLv3",
+              "TLSv1.1",
+              "TLSv1.2",
+              "TLSv1.3"
+            ],
+            "acceptable_cas": [],
+            "alpn": [],
+            "cert": {
+              "sig_alg": "sha256WithRSAEncryption",
+              "issued": "20250812143125Z",
+              "expires": "20251021143124Z",
+              "pubkey": {
+                "bits": 2048,
+                "type": "rsa"
+              },
+              "version": 2,
+              "extensions": [
+                {
+                  "critical": true,
+                  "data": "\\x03\\x02\\x05\\xa0",
+                  "name": "keyUsage"
+                },
+                {
+                  "data": "0\\n\\x06\\x08+\\x06\\x01\\x05\\x05\\x07\\x03\\x01",
+                  "name": "extendedKeyUsage"
+                },
+                {
+                  "critical": true,
+                  "data": "0\\x00",
+                  "name": "basicConstraints"
+                },
+                {
+                  "data": "\\x04\\x14\\xfc\\xa6$&q\\xd4\\x9a/w\\xe7((lA\\x88\\xaa,\\x81g\\x17",
+                  "name": "subjectKeyIdentifier"
+                },
+                {
+                  "data": "0\\x16\\x80\\x14\\xde\\x1b\\x1e\\xedy\\x15\\xd4>7$\\xc3!\\xbb\\xec49mB\\xb20",
+                  "name": "authorityKeyIdentifier"
+                },
+                {
+                  "data": "0J0!\\x06\\x08+\\x06\\x01\\x05\\x05\\x070\\x01\\x86\\x15http://o.pki.goog/wr20%\\x06\\x08+\\x06\\x01\\x05\\x05\\x070\\x02\\x86\\x19http://i.pki.goog/wr2.crt",
+                  "name": "authorityInfoAccess"
+                },
+                {
+                  "data": "0\\x82\\x01\\xb0\\x82\\x11*.googlevideo.com\\x82\\x14*.a1.googlevideo.com\\x82\\x16*.a1.googlevads-cn.com\\x82\\t*.bdn.dev\\x82\\x15*.origin-test.bdn.dev\\x82\\'*.c.doc-0-0-sj.sj.googleusercontent.com\\x82\\x0c*.c.2mdn.net\\x82\\x0f*.c.2mdn-cn.net\\x82\\x15*.dai.googlevideo.com\\x82\\x17*.dai.googlevads-cn.com\\x82\\x0f*.googlezip.net\\x82\\n*.gvt1.com\\x82\\r*.gvt1-cn.com\\x82\\x17*.offline-maps.gvt1.com\\x82\\x0f*.snap.gvt1.com\\x82\\x12*.snap.gvt1-cn.com\\x82\\x11*.gcpcdn.gvt1.com\\x82\\x13xn--ngstr-lra8j.com\\x82\\x15*.xn--ngstr-lra8j.com\\x82\\x0bi.ytimg.com\\x82\\x1dplay-lh.googleusercontent.com",
+                  "name": "subjectAltName"
+                },
+                {
+                  "data": "0\\n0\\x08\\x06\\x06g\\x81\\x0c\\x01\\x02\\x01",
+                  "name": "certificatePolicies"
+                },
+                {
+                  "data": "0-0+\\xa0)\\xa0\\'\\x86%http://c.pki.goog/wr2/75r4ZyA3vA0.crl",
+                  "name": "crlDistributionPoints"
+                },
+                {
+                  "data": "\\x04\\x81\\xf2\\x00\\xf0\\x00v\\x00\\xdd\\xdc\\xca4\\x95\\xd7\\xe1\\x16\\x05\\xe7\\x952\\xfa\\xc7\\x9f\\xf8=\\x1cP\\xdf\\xdb\\x00:\\x14\\x12v\\n,\\xac\\xbb\\xc8*\\x00\\x00\\x01\\x98\\x9e\\xe8d\\xf5\\x00\\x00\\x04\\x03\\x00G0E\\x02 &\\xa7,\\x9a\\x01 .|\\xe3\\xe6V\\x13@A\\xb5\\xc4\\x98<\\x90\\xd1|f\\x83J\\xbd\\xd4X\\xcc\\x9b1\\\\V\\x02!\\x00\\xaeC\\t\\xdc\\x81\\x13\\xca\\x04\\\\\\xefr\\xea})\\x98\\x9f\\x05\\x9bk\\x02\\x01\\x90\\xfa<g-\\x03\\x12\\xf6\\xa9\\xe5\\x14\\x00v\\x00\\xcc\\xfb\\x0fj\\x85q\\te\\xfe\\x95\\x9bS\\xce\\xe9\\xb2|\"\\xe9\\x85\\\\\\r\\x97\\x8d\\xb6\\xa9~T\\xc0\\xfeL\\r\\xb0\\x00\\x00\\x01\\x98\\x9e\\xe8i\\xe1\\x00\\x00\\x04\\x03\\x00G0E\\x02 GK\\x8a5\\xc3z\\x9a~\\xce\\x96\\xbbO\\xb8M`\\x1aP\\x84[\\xde\\'#$\\xa1\\x88\\xbcC\\x9doB\\x87<\\x02!\\x00\\x88\\xc3\\x99\\x97\\xf5L\\xb3\\xd9\\xd0\\x08\\xa2\\xfe\\xa8\\x01J\\xf7\\xccm5f\\xb8\\xed\\xc5\\xc4\\xf4\\x8b\\xfd\\xa0lE)\\xfb",
+                  "name": "ct_precert_scts"
+                }
+              ],
+              "fingerprint": {
+                "sha256": "377f443e6d9764d7b18d511414f3fb5317cbe2c93dd7644eab9c48dfd613f22a",
+                "sha1": "9dc0de416425d1ff9ed54cf768e8f77ac9fc79f3"
+              },
+              "serial": 340199106469407719803516190811139892895,
+              "issuer": {
+                "C": "US",
+                "CN": "WR2",
+                "O": "Google Trust Services"
+              },
+              "expired": false,
+              "subject": {
+                "CN": "*.googlevideo.com"
+              }
+            },
+            "cipher": {
+              "version": "TLSv1.3",
+              "bits": 256,
+              "name": "TLS_AES_256_GCM_SHA384"
+            },
+            "trust": {
+              "revoked": false,
+              "browser": null
+            },
+            "handshake_states": [
+              "before SSL initialization",
+              "SSLv3/TLS write client hello",
+              "SSLv3/TLS read server hello",
+              "TLSv1.3 read encrypted extensions",
+              "SSLv3/TLS read server certificate",
+              "TLSv1.3 read server certificate verify",
+              "SSLv3/TLS read finished",
+              "SSLv3/TLS write change cipher spec",
+              "SSLv3/TLS write finished",
+              "SSL negotiation finished successfully"
+            ],
+            "ja3s": "66e33336e3e99f75410126f42d44cc81",
+            "ocsp": {}
+          },
+          "hostnames": [
+            "i.ytimg.com",
+            "play-lh.googleusercontent.com",
+            "cache.google.com",
+            "xn--ngstr-lra8j.com"
+          ],
+          "location": {
+            "city": "Taipei",
+            "region_code": "04",
+            "area_code": null,
+            "longitude": 121.52639,
+            "latitude": 25.05306,
+            "country_code": "TW",
+            "country_name": "Taiwan"
+          },
+          "ip": 3536917229,
+          "domains": [
+            "ytimg.com",
+            "googleusercontent.com",
+            "google.com",
+            "xn--ngstr-lra8j.com"
+          ],
+          "org": "SaveCom International Inc.",
+          "data": "HTTP/1.1 404 Not Found\r\nDate: Sun, 31 Aug 2025 15:21:08 GMT\r\nContent-Type: text/html; charset=UTF-8\r\nServer: gvs 1.0\r\nContent-Length: 1561\r\nX-XSS-Protection: 0\r\nX-Frame-Options: SAMEORIGIN\r\n\r\n",
+          "port": 443,
+          "ip_str": "210.209.18.237"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:21:04.435190",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "adeefaa1-bf86-4015-bbf1-c48bff7eb0eb",
+            "crawler": "91597136eb9b132d7cc954511e0d9cbe7ce2e377"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-25.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579545,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 389,
+          "ip_str": "104.133.128.25"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:21:02.945984",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "f472678d3612dae195173796d7fb0bc0646dedc8",
+            "options": {},
+            "module": "auto",
+            "id": "04b191ee-7c00-40dd-b785-70b396fed87a"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-134.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579654,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 30006,
+          "ip_str": "104.133.128.134"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:20:59.532071",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "fdaad882f8a471cb097e14103f21131c697292fd",
+            "options": {},
+            "module": "auto",
+            "id": "1575d198-709a-46b5-a9da-1b89516555d1"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-253.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579773,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 9166,
+          "ip_str": "104.133.128.253"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:20:58.743703",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "c40ecb870c7d5b814ace96f62bd23f255aa42576",
+            "options": {},
+            "module": "auto",
+            "id": "fc267aa6-c92e-4e01-ba0a-232763c9bb37"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-20.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579540,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 8250,
+          "ip_str": "104.133.128.20"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:20:52.051023",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "http-simple-new",
+            "ptr": true,
+            "options": {},
+            "id": "29884c9f-af8e-45be-ad7a-c74355146e0f",
+            "crawler": "240a12b6c2ac5dba30ed961e4ab8f056540fdaf0"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-87.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579607,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 2480,
+          "ip_str": "104.133.128.87"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:19:52.105121",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "b42b38e8-8f2c-4106-bca2-61ade215ba43",
+            "crawler": "cdd92e2d835a37d2798fa6c7105171f4d214012f"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-149.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579669,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 9761,
+          "ip_str": "104.133.128.149"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:19:42.270842",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "ece74baf084aa99e6422133ec0b84bafd391fc44",
+            "options": {},
+            "module": "auto",
+            "id": "c89b0901-d6d1-4569-a759-4fd7dda999ec"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-119.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579639,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 461,
+          "ip_str": "104.133.128.119"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:19:33.031206",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "ece74baf084aa99e6422133ec0b84bafd391fc44",
+            "options": {},
+            "module": "auto",
+            "id": "ff73e82b-33b8-489d-a4bf-54732bff278a"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-212.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579732,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 12187,
+          "ip_str": "104.133.128.212"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:19:28.267491",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "https-simple-new",
+            "ptr": true,
+            "options": {},
+            "id": "492116a3-3516-4f81-af2e-66a1fe7de131",
+            "crawler": "78039f81a0245caa8ab71c98182f0eff0ce52aab"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-177.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579697,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 8089,
+          "ip_str": "104.133.128.177"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:19:26.839778",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "ece74baf084aa99e6422133ec0b84bafd391fc44",
+            "options": {},
+            "module": "auto",
+            "id": "ec7e5104-67cc-447b-af91-801dafb85650"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-113.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579633,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 49080,
+          "ip_str": "104.133.128.113"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:19:10.585648",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "5703ca44-b903-48d5-a5e7-7da9b84e68cf",
+            "crawler": "da082170496e1d9fffa27841c34a4fc492a9605a"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-180.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579700,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 3122,
+          "ip_str": "104.133.128.180"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:18:59.039854",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "ece74baf084aa99e6422133ec0b84bafd391fc44",
+            "options": {},
+            "module": "auto",
+            "id": "5280fa17-3c20-4677-a227-63e3602f3629"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-239.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579759,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 485,
+          "ip_str": "104.133.128.239"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:17:40.365528",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "3d7c256d-7cc3-47bd-bedb-afb3fa75b483",
+            "crawler": "1e4769fde0b9dbe1f84ba3a427cb5b0e415246c1"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-73.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579593,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 10001,
+          "ip_str": "104.133.128.73"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:17:39.560938",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "c4a1c68a139ae1a35b7fac13d0f8d67ac84192ff",
+            "options": {},
+            "module": "auto",
+            "id": "1f72b9ae-42ca-44bf-97e7-ff6f1215c33a"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-204.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579724,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 10398,
+          "ip_str": "104.133.128.204"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:17:16.310054",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "85a2598833c03b2cff4b6d747001845f87a89147",
+            "options": {},
+            "module": "auto",
+            "id": "0cd34e1c-0bee-4eeb-8d3e-b7c8ac4d83f2"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-244.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579764,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 12601,
+          "ip_str": "104.133.128.244"
+        },
+        {
+          "asn": "AS13370",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:16:48.156049",
+          "isp": "Ziply Fiber",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "06ec5a57-57f6-42d3-b98e-98accb00176e",
+            "crawler": "b7e172aad7e9ee5ee713a53e504c71bd19d7b284"
+          },
+          "hostnames": [
+            "cache.google.com"
+          ],
+          "location": {
+            "city": "Rock Island",
+            "region_code": "WA",
+            "area_code": null,
+            "longitude": -120.14395,
+            "latitude": 47.37707,
+            "country_code": "US",
+            "country_name": "United States"
+          },
+          "ip": 1065824441,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Ziply Fiber",
+          "data": "",
+          "port": 22,
+          "ip_str": "63.135.48.185"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:16:09.177460",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "fdaad882f8a471cb097e14103f21131c697292fd",
+            "options": {},
+            "module": "auto",
+            "id": "65e35bbd-01d5-4d32-9703-7849818590d6"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-214.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579734,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 49686,
+          "ip_str": "104.133.128.214"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:16:06.573823",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "https-simple-new",
+            "ptr": true,
+            "options": {},
+            "id": "e4f924b6-7c46-4355-b9cc-d09b56f82511",
+            "crawler": "78039f81a0245caa8ab71c98182f0eff0ce52aab"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-62.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579582,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 9943,
+          "ip_str": "104.133.128.62"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:15:53.707963",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "sap-router",
+            "ptr": true,
+            "options": {},
+            "id": "84973225-a098-4008-8ab8-ad63183732e1",
+            "crawler": "7f43fd5d79803cb945bdded9cda35381c22ebcc3"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-128.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579648,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 3299,
+          "ip_str": "104.133.128.128"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:15:53.692690",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "module": "darktrack-rat",
+            "ptr": true,
+            "options": {},
+            "id": "e7d7d1a2-25ff-41f9-a044-77e64f003514",
+            "crawler": "6d64feef3c6422575abbbf34b1a2e0d9a29b812d"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-4.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579524,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 9633,
+          "ip_str": "104.133.128.4"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:15:44.698170",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "1a919c43-a4eb-46f8-86da-49b06ae93f6d",
+            "crawler": "d0cd42d83a83f4bbf3a4d33a923fd37cb4a28ce3"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-62.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579582,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 587,
+          "ip_str": "104.133.128.62"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:15:08.836908",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "c4a1c68a139ae1a35b7fac13d0f8d67ac84192ff",
+            "options": {},
+            "module": "auto",
+            "id": "23c658d6-5576-43dc-a00c-ad5fdab5e2ca"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-221.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579741,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 8871,
+          "ip_str": "104.133.128.221"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:15:02.007817",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "ecd4c41c-ac2b-4f40-8d2d-30c431b98594",
+            "crawler": "d782b8552576a4738e40bdc31be872102b45c1c8"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-72.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579592,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 20070,
+          "ip_str": "104.133.128.72"
+        },
+        {
+          "hash": 1128731147,
+          "asn": "AS396982",
+          "http": {
+            "status": 302,
+            "robots_hash": null,
+            "redirects": [],
+            "title_hash": 1986402730,
+            "securitytxt": null,
+            "title": "302 Moved",
+            "sitemap_hash": null,
+            "robots": null,
+            "dom_hash": -47466794,
+            "headers_hash": 1448087711,
+            "host": "35.201.50.44",
+            "html": "<HTML><HEAD><meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\">\n<TITLE>302 Moved</TITLE></HEAD><BODY>\n<H1>302 Moved</H1>\nThe document has moved\n<A HREF=\"https://login.corp.google.com/request?s=35.201.50.44:443/uberproxy/&amp;d=https://35.201.50.44/%3Fupxsrf%3DAM2vRLk1SrFlKfMEyCvgNKZOYhnNY6bFK3_3LDFdU2uAXuqNdA:1756653298711&amp;maxAge=1200&amp;authLevel=2000000&amp;keyIds=-1273316527,-221346616,-1229300527,-2055258506,-593293778,-1018294551&amp;c=1\">here</A>.\r\n</BODY></HTML>\r\n",
+            "server_hash": null,
+            "location": "/",
+            "components": {},
+            "securitytxt_hash": null,
+            "server": null,
+            "sitemap": null,
+            "html_hash": -2045512416
+          },
+          "os": null,
+          "timestamp": "2025-08-31T15:14:58.755759",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "https",
+            "ptr": true,
+            "options": {},
+            "id": "c24fbfb6-edcc-43cf-8514-d8ba6a85edbd",
+            "crawler": "d0cd42d83a83f4bbf3a4d33a923fd37cb4a28ce3"
+          },
+          "ssl": {
+            "chain_sha256": [
+              "535b1ae5b42a4652a7bacdaff40447da5a1345d18c0ee0aa086a7bcf95f7204c",
+              "e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4",
+              "3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"
+            ],
+            "jarm": "29d3fd00029d29d00029d3fd29d29d63985fc14128dd24493be5d17e55731c",
+            "tlsext": [
+              {
+                "id": 23,
+                "name": "extended_master_secret"
+              },
+              {
+                "id": 65281,
+                "name": "renegotiation_info"
+              },
+              {
+                "id": 11,
+                "name": "ec_point_formats"
+              }
+            ],
+            "chain": [
+              "-----BEGIN CERTIFICATE-----\nMIIGUjCCBTqgAwIBAgIQCy0JZKC9O1MS1tdb33bfbDANBgkqhkiG9w0BAQsFADA7\nMQswCQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNlcnZpY2VzMQww\nCgYDVQQDEwNXUjIwHhcNMjUwODI0MTQzMjI2WhcNMjUxMTAyMTQzMjI1WjAkMSIw\nIAYDVQQDExl1YmVycHJveHkuY29ycC5nb29nbGUuY29tMIIBIjANBgkqhkiG9w0B\nAQEFAAOCAQ8AMIIBCgKCAQEApdRPhtakyaE2+hA92BLqdF7f4zvjvR8vQ3qhBVIE\nYjZ+sFK2Syno+9TO5qp4Z1ropjpQp3k7mnbJ1opUstGAf/4yqS5+cfkdEh+PSjpN\nCDIZbt+RqvJF7f0GEqKICkCko7cW26DeOR3JjpIu4+RlG6KE/VyTUmR4I7QIE8ZJ\nssyC21PGA11M8qbIMxq7SNwc8p3+syxcVKLxCZ/j3BztF4LXZrFznniH3MwqErr0\nJZKPwkjBFusFAh3H0EmWYdPPeuHDV8MmIsiZUhbLByeGv0eo/moBpwZ35GjOYvGM\ng4lQpibwzVW7CsU/YiP5fr2NNOdQjfIwMJsDv3OmgAH40wIDAQABo4IDZzCCA2Mw\nDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQC\nMAAwHQYDVR0OBBYEFPQmd9QFGxmFPB7UZlbkW7hbiTZHMB8GA1UdIwQYMBaAFN4b\nHu15FdQ+NyTDIbvsNDltQrIwMFgGCCsGAQUFBwEBBEwwSjAhBggrBgEFBQcwAYYV\naHR0cDovL28ucGtpLmdvb2cvd3IyMCUGCCsGAQUFBzAChhlodHRwOi8vaS5wa2ku\nZ29vZy93cjIuY3J0MIIBPQYDVR0RBIIBNDCCATCCGXViZXJwcm94eS5jb3JwLmdv\nb2dsZS5jb22CESouY29ycC5nb29nbGUuY29tghwqLmNvcnAuZ29vZ2xldXNlcmNv\nbnRlbnQuY29tgg5nb29nbGVwbGV4LmNvbYIQKi5nb29nbGVwbGV4LmNvbYIWKi5w\ncm94eS5nb29nbGVwcm9kLmNvbYIUKi5sZC5jb3JwLmdvb2dsZS5jb22CFyoubG9n\naW4uY29ycC5nb29nbGUuY29tghsqLmxvZ2luLWRldi5jb3JwLmdvb2dsZS5jb22C\nHCoubG9naW4tdGVzdC5jb3JwLmdvb2dsZS5jb22CHioubG9naW4tY2FuYXJ5LmNv\ncnAuZ29vZ2xlLmNvbYIeKi5sb2dpbi1zdGFibGUuY29ycC5nb29nbGUuY29tMBMG\nA1UdIAQMMAowCAYGZ4EMAQIBMDYGA1UdHwQvMC0wK6ApoCeGJWh0dHA6Ly9jLnBr\naS5nb29nL3dyMi83NXI0WnlBM3ZBMC5jcmwwggEEBgorBgEEAdZ5AgQCBIH1BIHy\nAPAAdgAS8U40vVNyTIQGGcOPP3oT+Oe1YoeInG0wBYTr5YYmOgAAAZjctaEMAAAE\nAwBHMEUCIHauy+Rx/Ve1nf2LcH28UVrphc8F7mcm9rXOjLM9zIJ2AiEA2wMtdGse\nZDGrjvw7o/l+t0Iq/XyTM8WxbsXcxWroM8AAdgDM+w9qhXEJZf6Vm1PO6bJ8IumF\nXA2XjbapflTA/kwNsAAAAZjctaFdAAAEAwBHMEUCIAqtGj5yAqQSKyessNUQeS+M\npsyAbhEaDkbmvvQHun5XAiEA4918m/vhkxFWagfNJW/Q7xu8wj3YTXbp9+Lj6HRK\nDPkwDQYJKoZIhvcNAQELBQADggEBAFZT9Mf+HyN98z824gqxHdA0RKyF09DJdtXA\neoN+hcbh7YPwUPZONA88OXT1gu2mGnADGT1aao45s4sdXd22YLjQSda8r2FgXvHs\nqNVuPAg6U8ULZWa6y+RqI889RtkjvESQ433MNeddWUg+g0bxNvK24xdKqRfggbDb\nnn9ZZz3PekXIGzX/2tcArfY1yIAQknjPGb789yj9C6c6xlu9cf8vyQqaQCMt7QMv\nI0qEqb2UHGS5mdStTvdISv+3N62WRfMSfi3fgZJ25Omk/LP2TxY8iMaNERwwA3I2\n48q4cuKzdpwxL7Qqq4jnqLrlhxdh87fGkI110LgdnRHEBHVvbtQ=\n-----END CERTIFICATE-----\n",
+              "-----BEGIN CERTIFICATE-----\nMIIFCzCCAvOgAwIBAgIQf/AFoHxM3tEArZ1mpRB7mDANBgkqhkiG9w0BAQsFADBH\nMQswCQYDVQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExM\nQzEUMBIGA1UEAxMLR1RTIFJvb3QgUjEwHhcNMjMxMjEzMDkwMDAwWhcNMjkwMjIw\nMTQwMDAwWjA7MQswCQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNl\ncnZpY2VzMQwwCgYDVQQDEwNXUjIwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEK\nAoIBAQCp/5x/RR5wqFOfytnlDd5GV1d9vI+aWqxG8YSau5HbyfsvAfuSCQAWXqAc\n+MGr+XgvSszYhaLYWTwO0xj7sfUkDSbutltkdnwUxy96zqhMt/TZCPzfhyM1IKji\naeKMTj+xWfpgoh6zySBTGYLKNlNtYE3pAJH8do1cCA8Kwtzxc2vFE24KT3rC8gIc\nLrRjg9ox9i11MLL7q8Ju26nADrn5Z9TDJVd06wW06Y613ijNzHoU5HEDy01hLmFX\nxRmpC5iEGuh5KdmyjS//V2pm4M6rlagplmNwEmceOuHbsCFx13ye/aoXbv4r+zgX\nFNFmp6+atXDMyGOBOozAKql2N87jAgMBAAGjgf4wgfswDgYDVR0PAQH/BAQDAgGG\nMB0GA1UdJQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjASBgNVHRMBAf8ECDAGAQH/\nAgEAMB0GA1UdDgQWBBTeGx7teRXUPjckwyG77DQ5bUKyMDAfBgNVHSMEGDAWgBTk\nrysmcRorSCeFL1JmLO/wiRNxPjA0BggrBgEFBQcBAQQoMCYwJAYIKwYBBQUHMAKG\nGGh0dHA6Ly9pLnBraS5nb29nL3IxLmNydDArBgNVHR8EJDAiMCCgHqAchhpodHRw\nOi8vYy5wa2kuZ29vZy9yL3IxLmNybDATBgNVHSAEDDAKMAgGBmeBDAECATANBgkq\nhkiG9w0BAQsFAAOCAgEARXWL5R87RBOWGqtY8TXJbz3S0DNKhjO6V1FP7sQ02hYS\nTL8Tnw3UVOlIecAwPJQl8hr0ujKUtjNyC4XuCRElNJThb0Lbgpt7fyqaqf9/qdLe\nSiDLs/sDA7j4BwXaWZIvGEaYzq9yviQmsR4ATb0IrZNBRAq7x9UBhb+TV+PfdBJT\nDhEl05vc3ssnbrPCuTNiOcLgNeFbpwkuGcuRKnZc8d/KI4RApW//mkHgte8y0YWu\nryUJ8GLFbsLIbjL9uNrizkqRSvOFVU6xddZIMy9vhNkSXJ/UcZhjJY1pXAprffJB\nvei7j+Qi151lRehMCofa6WBmiA4fx+FOVsV2/7R6V2nyAiIJJkEd2nSi5SnzxJrl\nXdaqev3htytmOPvoKWa676ATL/hzfvDaQBEcXd2Ppvy+275W+DKcH0FBbX62xevG\niza3F4ydzxl6NJ8hk8R+dDXSqv1MbRT1ybB5W0k8878XSOjvmiYTDIfyc9acxVJr\nY/cykHipa+te1pOhv7wYPYtZ9orGBV5SGOJm4NrB3K1aJar0RfzxC3ikr7Dyc6Qw\nqDTBU39CluVIQeuQRgwG3MuSxl7zRERDRilGoKb8uY45JzmxWuKxrfwT/478JuHU\n/oTxUFqOl2stKnn7QGTq8z29W+GgBLCXSBxC9epaHM0myFH/FJlniXJfHeytWt0=\n-----END CERTIFICATE-----\n",
+              "-----BEGIN CERTIFICATE-----\nMIIFYjCCBEqgAwIBAgIQd70NbNs2+RrqIQ/E8FjTDTANBgkqhkiG9w0BAQsFADBX\nMQswCQYDVQQGEwJCRTEZMBcGA1UEChMQR2xvYmFsU2lnbiBudi1zYTEQMA4GA1UE\nCxMHUm9vdCBDQTEbMBkGA1UEAxMSR2xvYmFsU2lnbiBSb290IENBMB4XDTIwMDYx\nOTAwMDA0MloXDTI4MDEyODAwMDA0MlowRzELMAkGA1UEBhMCVVMxIjAgBgNVBAoT\nGUdvb2dsZSBUcnVzdCBTZXJ2aWNlcyBMTEMxFDASBgNVBAMTC0dUUyBSb290IFIx\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAthECix7joXebO9y/lD63\nladAPKH9gvl9MgaCcfb2jH/76Nu8ai6Xl6OMS/kr9rH5zoQdsfnFl97vufKj6bwS\niV6nqlKr+CMny6SxnGPb15l+8Ape62im9MZaRw1NEDPjTrETo8gYbEvs/AmQ351k\nKSUjB6G00j0uYODP0gmHu81I8E3CwnqIiru6z1kZ1q+PsAewnjHxgsHA3y6mbWwZ\nDrXYfiYaRQM9sHmklCitD38m5agI/pboPGiUU+6DOogrFZYJsuB6jC511pzrp1Zk\nj5ZPaK49l8KEj8C8QMALXL32h7M1bKwYUH+E4EzNktMg6TO8UpmvMrUpsyUqtEj5\ncuHKZPfmghCN6J3Cioj6OGaK/GP5Afl4/Xtcd/p2h/rs37EOeZVXtL0m79YB0esW\nCruOC7XFxYpVq9Os6pFLKcwZpDIlTirxZUTQAs6qzkm06p98g7BAe+dDq6dso499\niYH6TKX/1Y7DzkvgtdizjkXPdsDtQCv9Uw+wp9U7DbGKogPeMa3Md+pvez7W35Ei\nEua++tgy/BBjFFFy3l3WFpO9KWgz7zpm7AeKJt8T11dleCfeXkkUAKIAf5qoIbap\nsZWwpbkNFhHax2xIPEDgfg1azVY80ZcFuctL7TlLnMQ/0lUTbiSw1nH69MG6zO0b\n9f6BQdgAmD06yK56mDcYBZUCAwEAAaOCATgwggE0MA4GA1UdDwEB/wQEAwIBhjAP\nBgNVHRMBAf8EBTADAQH/MB0GA1UdDgQWBBTkrysmcRorSCeFL1JmLO/wiRNxPjAf\nBgNVHSMEGDAWgBRge2YaRQ2XyolQL30EzTSo//z9SzBgBggrBgEFBQcBAQRUMFIw\nJQYIKwYBBQUHMAGGGWh0dHA6Ly9vY3NwLnBraS5nb29nL2dzcjEwKQYIKwYBBQUH\nMAKGHWh0dHA6Ly9wa2kuZ29vZy9nc3IxL2dzcjEuY3J0MDIGA1UdHwQrMCkwJ6Al\noCOGIWh0dHA6Ly9jcmwucGtpLmdvb2cvZ3NyMS9nc3IxLmNybDA7BgNVHSAENDAy\nMAgGBmeBDAECATAIBgZngQwBAgIwDQYLKwYBBAHWeQIFAwIwDQYLKwYBBAHWeQIF\nAwMwDQYJKoZIhvcNAQELBQADggEBADSkHrEoo9C0dhemMXoh6dFSPsjbdBZBiLg9\nNR3t5P+T4Vxfq7vqfM/b5A3Ri1fyJm9bvhdGaJQ3b2t6yMAYN/olUazsaL+yyEn9\nWprKASOshIArAoyZl+tJaox118fessmXn1hIVw41oeQa1v1vg4Fv74zPl6/AhSrw\n9U5pCZEt4Wi4wStz6dTZ/CLANx8LZh1J7QJVj2fhMtfTJr9w4z30Z209fOU0iOMy\n+qduBmpvvYuR7hZL6Dupszfnw0Skfths18dG9ZKb59UhvmaSGZRVbNQpsg3BZlvi\nd0lIKO2d1xozclOzgjXPYovJJIultzkMu34qQb9Sz/yilrbCgj8=\n-----END CERTIFICATE-----\n"
+            ],
+            "versions": [
+              "-TLSv1",
+              "-SSLv2",
+              "-SSLv3",
+              "-TLSv1.1",
+              "TLSv1.2",
+              "-TLSv1.3"
+            ],
+            "acceptable_cas": [
+              {
+                "raw": "MCsxKTAnBgNVBAoMIGFjOTgwMTVlNjQwNWM0ZGI1YWI5YzAxMmZmOTNhZWMz\n",
+                "hash": 3149589244,
+                "components": {
+                  "O": "ac98015e6405c4db5ab9c012ff93aec3"
+                }
+              },
+              {
+                "raw": "MIHCMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4g\nVmlldzETMBEGA1UEChMKR29vZ2xlIExMQzENMAsGA1UECxMEQ29ycDFiMGAGA1UEAwxZZW50ZXJw\ncmlzZV92MV9jb3JwX2NsaWVudF9yb290LXNpZ25lci0wLTIwMTgtMDYtMjFUMTU6NDM6MzMtMDc6\nMDAgSzoxLCAyOjNZS0wzYjFFUW5zOjA6MTg=\n",
+                "hash": 516117327,
+                "components": {
+                  "C": "US",
+                  "CN": "enterprise_v1_corp_client_root-signer-0-2018-06-21T15:43:33-07:00 K:1, 2:3YKL3b1EQns:0:18",
+                  "L": "Mountain View",
+                  "O": "Google LLC",
+                  "ST": "California",
+                  "OU": "Corp"
+                }
+              },
+              {
+                "raw": "MEYxKTAnBgNVBAoMIGFjOTgwMTVlNjQwNWM0ZGI1YWI5YzAxMmZmOTNhZWMzMRkwFwYDVQQLDBBD\nbGllbnQgQXV0aG9yaXR5\n",
+                "hash": 25022412,
+                "components": {
+                  "OU": "Client Authority",
+                  "O": "ac98015e6405c4db5ab9c012ff93aec3"
+                }
+              },
+              {
+                "raw": "MIG9MQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4g\nVmlldzETMBEGA1UEChMKR29vZ2xlIExMQzENMAsGA1UECxMEQ29ycDFdMFsGA1UEAwxUZW50ZXJw\ncmlzZV92MV9jb3JwX2NsaWVudC1zaWduZXItMC0yMDE4LTA3LTAzVDEwOjU1OjEwLTA3OjAwIEs6\nMSwgMjpCWG1obmVQbUdONDowOjE4\n",
+                "hash": 1456802620,
+                "components": {
+                  "C": "US",
+                  "CN": "enterprise_v1_corp_client-signer-0-2018-07-03T10:55:10-07:00 K:1, 2:BXmhnePmGN4:0:18",
+                  "L": "Mountain View",
+                  "O": "Google LLC",
+                  "ST": "California",
+                  "OU": "Corp"
+                }
+              },
+              {
+                "raw": "MIG3MQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4g\nVmlldzETMBEGA1UEChMKR29vZ2xlIExMQzENMAsGA1UECxMEQ29ycDFXMFUGA1UEAwxOZ2VjY19z\naWduaW5nX2tleV90ZW1wb3JhcnktMC0yMDI1LTAyLTExVDA3OjA5OjI4LTA4OjAwIEs6MSwgMTpE\nTkRJb3ozRENLWTowOjI4\n",
+                "hash": 777066426,
+                "components": {
+                  "C": "US",
+                  "CN": "gecc_signing_key_temporary-0-2025-02-11T07:09:28-08:00 K:1, 1:DNDIoz3DCKY:0:28",
+                  "L": "Mountain View",
+                  "O": "Google LLC",
+                  "ST": "California",
+                  "OU": "Corp"
+                }
+              }
+            ],
+            "alpn": [
+              "grpc-exp",
+              "h2",
+              "http/1.1"
+            ],
+            "cert": {
+              "sig_alg": "sha256WithRSAEncryption",
+              "issued": "20250824143226Z",
+              "expires": "20251102143225Z",
+              "pubkey": {
+                "bits": 2048,
+                "type": "rsa"
+              },
+              "version": 2,
+              "extensions": [
+                {
+                  "critical": true,
+                  "data": "\\x03\\x02\\x05\\xa0",
+                  "name": "keyUsage"
+                },
+                {
+                  "data": "0\\n\\x06\\x08+\\x06\\x01\\x05\\x05\\x07\\x03\\x01",
+                  "name": "extendedKeyUsage"
+                },
+                {
+                  "critical": true,
+                  "data": "0\\x00",
+                  "name": "basicConstraints"
+                },
+                {
+                  "data": "\\x04\\x14\\xf4&w\\xd4\\x05\\x1b\\x19\\x85<\\x1e\\xd4fV\\xe4[\\xb8[\\x896G",
+                  "name": "subjectKeyIdentifier"
+                },
+                {
+                  "data": "0\\x16\\x80\\x14\\xde\\x1b\\x1e\\xedy\\x15\\xd4>7$\\xc3!\\xbb\\xec49mB\\xb20",
+                  "name": "authorityKeyIdentifier"
+                },
+                {
+                  "data": "0J0!\\x06\\x08+\\x06\\x01\\x05\\x05\\x070\\x01\\x86\\x15http://o.pki.goog/wr20%\\x06\\x08+\\x06\\x01\\x05\\x05\\x070\\x02\\x86\\x19http://i.pki.goog/wr2.crt",
+                  "name": "authorityInfoAccess"
+                },
+                {
+                  "data": "0\\x82\\x010\\x82\\x19uberproxy.corp.google.com\\x82\\x11*.corp.google.com\\x82\\x1c*.corp.googleusercontent.com\\x82\\x0egoogleplex.com\\x82\\x10*.googleplex.com\\x82\\x16*.proxy.googleprod.com\\x82\\x14*.ld.corp.google.com\\x82\\x17*.login.corp.google.com\\x82\\x1b*.login-dev.corp.google.com\\x82\\x1c*.login-test.corp.google.com\\x82\\x1e*.login-canary.corp.google.com\\x82\\x1e*.login-stable.corp.google.com",
+                  "name": "subjectAltName"
+                },
+                {
+                  "data": "0\\n0\\x08\\x06\\x06g\\x81\\x0c\\x01\\x02\\x01",
+                  "name": "certificatePolicies"
+                },
+                {
+                  "data": "0-0+\\xa0)\\xa0\\'\\x86%http://c.pki.goog/wr2/75r4ZyA3vA0.crl",
+                  "name": "crlDistributionPoints"
+                },
+                {
+                  "data": "\\x04\\x81\\xf2\\x00\\xf0\\x00v\\x00\\x12\\xf1N4\\xbdSrL\\x84\\x06\\x19\\xc3\\x8f?z\\x13\\xf8\\xe7\\xb5b\\x87\\x88\\x9cm0\\x05\\x84\\xeb\\xe5\\x86&:\\x00\\x00\\x01\\x98\\xdc\\xb5\\xa1\\x0c\\x00\\x00\\x04\\x03\\x00G0E\\x02 v\\xae\\xcb\\xe4q\\xfdW\\xb5\\x9d\\xfd\\x8bp}\\xbcQZ\\xe9\\x85\\xcf\\x05\\xeeg&\\xf6\\xb5\\xce\\x8c\\xb3=\\xcc\\x82v\\x02!\\x00\\xdb\\x03-tk\\x1ed1\\xab\\x8e\\xfc;\\xa3\\xf9~\\xb7B*\\xfd|\\x933\\xc5\\xb1n\\xc5\\xdc\\xc5j\\xe83\\xc0\\x00v\\x00\\xcc\\xfb\\x0fj\\x85q\\te\\xfe\\x95\\x9bS\\xce\\xe9\\xb2|\"\\xe9\\x85\\\\\\r\\x97\\x8d\\xb6\\xa9~T\\xc0\\xfeL\\r\\xb0\\x00\\x00\\x01\\x98\\xdc\\xb5\\xa1]\\x00\\x00\\x04\\x03\\x00G0E\\x02 \\n\\xad\\x1a>r\\x02\\xa4\\x12+\\'\\xac\\xb0\\xd5\\x10y/\\x8c\\xa6\\xcc\\x80n\\x11\\x1a\\x0eF\\xe6\\xbe\\xf4\\x07\\xba~W\\x02!\\x00\\xe3\\xdd|\\x9b\\xfb\\xe1\\x93\\x11Vj\\x07\\xcd%o\\xd0\\xef\\x1b\\xbc\\xc2=\\xd8Mv\\xe9\\xf7\\xe2\\xe3\\xe8tJ\\x0c\\xf9",
+                  "name": "ct_precert_scts"
+                }
+              ],
+              "fingerprint": {
+                "sha256": "535b1ae5b42a4652a7bacdaff40447da5a1345d18c0ee0aa086a7bcf95f7204c",
+                "sha1": "f31f880e94adb8d432a75cb5dd4cc3c7eab783bb"
+              },
+              "serial": 14855351826517194840075457341790019436,
+              "issuer": {
+                "C": "US",
+                "CN": "WR2",
+                "O": "Google Trust Services"
+              },
+              "expired": false,
+              "subject": {
+                "CN": "uberproxy.corp.google.com"
+              }
+            },
+            "cipher": {
+              "version": "TLSv1.2",
+              "bits": 256,
+              "name": "ECDHE-RSA-CHACHA20-POLY1305"
+            },
+            "trust": {
+              "revoked": false,
+              "browser": null
+            },
+            "handshake_states": [
+              "before SSL initialization",
+              "SSLv3/TLS write client hello",
+              "SSLv3/TLS read server hello",
+              "SSLv3/TLS read server certificate",
+              "SSLv3/TLS read server key exchange",
+              "SSLv3/TLS read server certificate request",
+              "SSLv3/TLS read server done",
+              "SSLv3/TLS write client certificate",
+              "SSLv3/TLS write client key exchange",
+              "SSLv3/TLS write change cipher spec",
+              "SSLv3/TLS write finished",
+              "SSLv3/TLS read change cipher spec",
+              "SSLv3/TLS read finished",
+              "SSL negotiation finished successfully"
+            ],
+            "ja3s": null,
+            "ocsp": {}
+          },
+          "hostnames": [
+            "44.50.201.35.bc.googleusercontent.com",
+            "googleplex.com",
+            "uberproxy.corp.google.com"
+          ],
+          "location": {
+            "city": "Mountain View",
+            "region_code": "CA",
+            "area_code": null,
+            "longitude": -122.11746,
+            "latitude": 38.00881,
+            "country_code": "US",
+            "country_name": "United States"
+          },
+          "ip": 600388140,
+          "domains": [
+            "googleusercontent.com",
+            "googleplex.com",
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "HTTP/1.1 302 Found\r\nCache-Control: private\r\nContent-Type: text/html; charset=UTF-8\r\nReferrer-Policy: no-referrer\r\nLocation: https://login.corp.google.com/request?s=35.201.50.44:443/uberproxy/&d=https://35.201.50.44/%3Fupxsrf%3DAM2vRLk1SrFlKfMEyCvgNKZOYhnNY6bFK3_3LDFdU2uAXuqNdA:1756653298711&maxAge=1200&authLevel=2000000&keyIds=-1273316527,-221346616,-1229300527,-2055258506,-593293778,-1018294551&c=1\r\nContent-Length: 495\r\nAccept-CH: Sec-CH-UA, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version, Sec-CH-UA-WoW64\r\nPermissions-Policy: ch-ua=*, ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-mobile=*, ch-ua-model=*, ch-ua-platform=*, ch-ua-platform-version=*, ch-ua-wow64=*\r\nDate: Sun, 31 Aug 2025 15:14:58 GMT\r\nCross-Origin-Opener-Policy-Report-Only: same-origin; report-to=\"gfe-l2-uberproxy\"\r\nReport-To: {\"group\":\"gfe-l2-uberproxy\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/l2-uberproxy\"}]}\r\n\r\n",
+          "port": 443,
+          "ip_str": "35.201.50.44"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:14:51.911105",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "fdaad882f8a471cb097e14103f21131c697292fd",
+            "options": {},
+            "module": "auto",
+            "id": "1f095ef3-a721-4b89-9a3d-48481edec01d"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-129.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579649,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 8248,
+          "ip_str": "104.133.128.129"
+        },
+        {
+          "hash": 1683844040,
+          "asn": "AS262847",
+          "http": {
+            "status": 404,
+            "robots_hash": -871861326,
+            "redirects": [],
+            "title_hash": -528944788,
+            "securitytxt": null,
+            "title": "Error 404 (Not Found)!!1",
+            "sitemap_hash": null,
+            "robots": "User-agent: *\nDisallow: /",
+            "dom_hash": 592782032,
+            "headers_hash": 1164103235,
+            "host": "177.10.57.254",
+            "html": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That\u2019s an error.</ins>\n  <p>The requested URL <code>/</code> was not found on this server.  <ins>That\u2019s all we know.</ins>\n",
+            "server_hash": 789017673,
+            "location": "/",
+            "securitytxt_hash": null,
+            "server": "gvs 1.0",
+            "sitemap": null,
+            "html_hash": 1735991695
+          },
+          "os": null,
+          "timestamp": "2025-08-31T15:14:45.613651",
+          "isp": "DBUG TELECOM LTDA",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "http",
+            "ptr": true,
+            "options": {},
+            "id": "53b840e0-a2e8-44f2-903e-bef46a28cd66",
+            "crawler": "487814a778c983e2dcef234806292d88c5cbf3ec"
+          },
+          "hostnames": [
+            "cache.google.com"
+          ],
+          "location": {
+            "city": "Palmeira",
+            "region_code": "PR",
+            "area_code": null,
+            "longitude": -50.00639,
+            "latitude": -25.42944,
+            "country_code": "BR",
+            "country_name": "Brazil"
+          },
+          "ip": 2970237438,
+          "domains": [
+            "google.com"
+          ],
+          "org": "DBUG TELECOM LTDA",
+          "data": "HTTP/1.1 404 Not Found\r\nDate: Sun, 31 Aug 2025 15:14:45 GMT\r\nContent-Type: text/html; charset=UTF-8\r\nServer: gvs 1.0\r\nContent-Length: 1561\r\nX-XSS-Protection: 0\r\nX-Frame-Options: SAMEORIGIN\r\n\r\n",
+          "port": 80,
+          "ip_str": "177.10.57.254"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:14:39.792505",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "c1d8745b-a115-4f7b-8740-5b77cc8c1540",
+            "crawler": "49217c0cdcbcebaf23c2979ae16d4eba64180b1f"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-155.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579675,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 9051,
+          "ip_str": "104.133.128.155"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:14:38.850976",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "https-simple-new",
+            "ptr": true,
+            "options": {},
+            "id": "3fe5d83a-2398-4893-b439-53385a27a82c",
+            "crawler": "7f43fd5d79803cb945bdded9cda35381c22ebcc3"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-241.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579761,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 9943,
+          "ip_str": "104.133.128.241"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:14:26.795936",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "module": "slp",
+            "ptr": true,
+            "options": {},
+            "id": "4303916a-1d42-4389-98b2-0e000d27c31b",
+            "crawler": "ee2ca87eda2faa9cbd554af69719b1fed0f4f462"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-161.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579681,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 427,
+          "ip_str": "104.133.128.161"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:14:21.759107",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "7b501725715d33cda563c0465bb3001da0cfdd2c",
+            "options": {},
+            "module": "auto",
+            "id": "7be3641d-8ab9-4ca6-9185-1560a823a2af"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-245.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579765,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 8839,
+          "ip_str": "104.133.128.245"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:13:36.871778",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "442aa453-a591-4ea1-8c9a-7f885b46d86d",
+            "crawler": "f33d80a7ca4b7417d1867303f3af6b398f76f284"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-47.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579567,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 503,
+          "ip_str": "104.133.128.47"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:13:34.946862",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "https-simple-new",
+            "ptr": true,
+            "options": {},
+            "id": "aba47f88-1eed-4333-a769-b369276e53c7",
+            "crawler": "9ba1aebd6fdc14ec02a2bae1c95ae331ea6f1080"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-126.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579646,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 8083,
+          "ip_str": "104.133.128.126"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:13:31.320388",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "https-simple-new",
+            "ptr": true,
+            "options": {},
+            "id": "162fedd0-27e4-4a07-b7fa-db28156c6387",
+            "crawler": "6f55d367cbfc8dfe8f206264b1aea3853dd5b496"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-94.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579614,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 9091,
+          "ip_str": "104.133.128.94"
+        },
+        {
+          "hash": 2140616198,
+          "product": "nginx",
+          "http": {
+            "status": 400,
+            "robots_hash": null,
+            "redirects": [],
+            "title_hash": -674769028,
+            "securitytxt": null,
+            "title": "400 Bad Request",
+            "sitemap_hash": null,
+            "robots": null,
+            "dom_hash": -965129812,
+            "headers_hash": 1280049706,
+            "host": "181.225.45.29",
+            "html": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t\t<title>400 Bad Request</title>\n\t\t<style type=\"text/css\">body{margin:5% auto 0 auto;padding:0 18px}.P{margin:0 22%}.O{margin-top:20px}.N{margin-top:10px}.M{margin:10px 0 30px 0}.L{margin-bottom:60px}.K{font-size:25px;color:#F90}.J{font-size:14px}.I{font-size:20px}.H{font-size:18px}.G{font-size:16px}.F{width:230px;float:left}.E{margin-top:5px}.D{margin:8px 0 0 -20px}.C{color:#3CF;cursor:pointer}.B{color:#909090;margin-top:15px}.A{line-height:30px}.hide_me{display:none}</style>\n\t</head>\n\t<body>\n\t\t<div id=\"p\" class=\"P\">\n\t\t\t<div class=\"K\">400</div>\n\t\t\t<div class=\"O I\">Bad Request</div>\n\t\t\t<p class=\"J A L\">Error Times: Sun, 31 Aug 2025 15:13:17 GMT\n\t\t\t\t<br>\n\t\t\t\t<span class=\"F\">IP: 224.146.118.33</span>Node information: VM-CCS-01lIj125\n\t\t\t\t<br>URL: http://181.225.45.29/\n\t\t\t\t<br>Request-Id: 68b4668d_VM-CCS-01lIj125_29844-54285\n\t\t\t\t<br>\n\t\t\t\t<br>Check:\n\t\t\t\t<span class=\"C G\" onclick=\"s(0)\">Details</span></p>\n\t\t</div>\n\t\t<div id=\"d\" class=\"hide_me P H\">\n\t\t\t<div class=\"K\">ERROR</div>\n\t\t\t<p class=\"O I\">\"The Requested URL could not be retrieved</p>\n\t\t\t<div class=\"O\">\n\t\t\t\t<div>While trying to retrieve the URL:</div>\n\t\t\t\t<pre class=\"B G\">http://181.225.45.29/</pre></div>\n\t\t\t<div class=\"M\">\n\t\t\t\t<span>The following error was encountered:</span>\n\t\t\t\t<ul class=\"E\">\n\t\t\t\t\t<li class=\"D G\">Invalid Request</li></ul>\n\t\t\t</div>\n\t\t\t<div class=\"M\">\n\t\t\t\t<span>This request could not be forwarded to the origin server or to any higher level cache servers. The most likely cause for this error is that:</span>\n\t\t\t\t<ul class=\"E G\">\n\t\t\t\t\t<li class=\"D\">Missing or unknown request method</li>\n\t\t\t\t\t<li class=\"D\">Missing URL</li>\n\t\t\t\t\t<li class=\"D\">Missing HTTP Identifier (HTTP/1.0)</li>\n\t\t\t\t\t<li class=\"D\">Request is too large</li>\n\t\t\t\t\t<li class=\"D\">Content-Length missing for POST or PUT requests</li>\n\t\t\t\t\t<li class=\"D\">Illegal character in hostname;underscores are not allowed</li>\n\t\t\t\t\t<li class=\"D\">Range Invalid</li></ul>\n\t\t\t</div>\n\t\t\t<a class=\"N C\" href=\"#\" onclick=\"s(1)\">return</a></div>\n\t\t<script type=\"text/javascript\">function e(i) {\n\t\t\t\treturn document.getElementById(i);\n\t\t\t}\n\t\t\tfunction d(i, t) {\n\t\t\t\te(i).style.display = (t ? 'block': 'none');\n\t\t\t}\n\t\t\tfunction s(e) {\n\t\t\t\td('p', e);\n\t\t\t\td('d', !e);\n\t\t\t}</script>\n\t</body>\n</html>",
+            "server_hash": -1340961475,
+            "location": "/",
+            "components": {
+              "Nginx": {
+                "categories": [
+                  "Web servers",
+                  "Reverse proxies"
+                ]
+              }
+            },
+            "securitytxt_hash": null,
+            "server": "nginx",
+            "sitemap": null,
+            "html_hash": 409932836
+          },
+          "os": null,
+          "transport": "tcp",
+          "timestamp": "2025-08-31T15:13:17.466277",
+          "isp": "IFX Networks Venezuela C.A.",
+          "cpe23": [
+            "cpe:2.3:a:f5:nginx"
+          ],
+          "cpe": [
+            "cpe:/a:f5:nginx"
+          ],
+          "_shodan": {
+            "region": "na",
+            "module": "http-simple-new",
+            "ptr": true,
+            "options": {},
+            "id": "c0f0db0d-807e-4e57-afc6-40f55ffdc157",
+            "crawler": "85a5be66a1913a867d4f8cd62bd10fb79f410a2a"
+          },
+          "asn": "AS8053",
+          "hostnames": [
+            "cache.google.com"
+          ],
+          "location": {
+            "city": "Caracas",
+            "region_code": "A",
+            "area_code": null,
+            "longitude": -66.87919,
+            "latitude": 10.48801,
+            "country_code": "VE",
+            "country_name": "Venezuela, Bolivarian Republic of"
+          },
+          "ip": 3051433245,
+          "domains": [
+            "google.com"
+          ],
+          "org": "IFX Networks Venezuela C.A.",
+          "data": "HTTP/1.1 400 Bad Request\r\nServer: nginx\r\nDate: Sun, 31 Aug 2025 15:13:17 GMT\r\nContent-Type: text/html\r\nContent-Length: 2414\r\nConnection: close\r\nx-ws-request-id: 68b4668d_VM-CCS-01lIj125_29844-54285\r\n\r\n",
+          "port": 5005,
+          "ip_str": "181.225.45.29"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:12:58.016096",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "ece74baf084aa99e6422133ec0b84bafd391fc44",
+            "options": {},
+            "module": "auto",
+            "id": "9addb5c7-c565-4a52-8b87-878c32ec154d"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-191.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579711,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 843,
+          "ip_str": "104.133.128.191"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:12:57.457466",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "http",
+            "ptr": true,
+            "options": {},
+            "id": "e09145e9-3022-4c8a-aed1-72fc6aef03fc",
+            "crawler": "78039f81a0245caa8ab71c98182f0eff0ce52aab"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-122.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579642,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 80,
+          "ip_str": "104.133.128.122"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:12:45.670944",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "module": "http-simple-new",
+            "ptr": true,
+            "options": {},
+            "id": "52f38826-a7f1-49f2-a79c-f09b9c09d878",
+            "crawler": "f33d80a7ca4b7417d1867303f3af6b398f76f284"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-155.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579675,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 25105,
+          "ip_str": "104.133.128.155"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:12:34.805390",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "3318df79ddd6eb8be712bcb310e94bbf23160760",
+            "options": {},
+            "module": "auto",
+            "id": "67f7a343-53e8-46ed-bc0d-554bdb765c33"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-108.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579628,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 12442,
+          "ip_str": "104.133.128.108"
+        },
+        {
+          "hash": 19710037,
+          "asn": "AS15994",
+          "http": {
+            "status": 404,
+            "robots_hash": -871861326,
+            "redirects": [],
+            "title_hash": -528944788,
+            "securitytxt": null,
+            "title": "Error 404 (Not Found)!!1",
+            "sitemap_hash": null,
+            "robots": "User-agent: *\nDisallow: /",
+            "dom_hash": 592782032,
+            "headers_hash": 1164103235,
+            "host": "83.139.67.18",
+            "html": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That\u2019s an error.</ins>\n  <p>The requested URL <code>/</code> was not found on this server.  <ins>That\u2019s all we know.</ins>\n",
+            "server_hash": 789017673,
+            "location": "/",
+            "securitytxt_hash": null,
+            "server": "gvs 1.0",
+            "sitemap": null,
+            "html_hash": 1735991695
+          },
+          "os": null,
+          "timestamp": "2025-08-31T15:12:34.254384",
+          "isp": "A1 Hrvatska d.o.o.",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "module": "http",
+            "ptr": true,
+            "options": {},
+            "id": "0b8dc269-818c-471e-b388-4b74ea49cdc3",
+            "crawler": "49217c0cdcbcebaf23c2979ae16d4eba64180b1f"
+          },
+          "hostnames": [
+            "cache.google.com"
+          ],
+          "location": {
+            "city": "Zagreb",
+            "region_code": "21",
+            "area_code": null,
+            "longitude": 15.97798,
+            "latitude": 45.81444,
+            "country_code": "HR",
+            "country_name": "Croatia"
+          },
+          "ip": 1401635602,
+          "domains": [
+            "google.com"
+          ],
+          "org": "VIPNET-INTERNO",
+          "data": "HTTP/1.1 404 Not Found\r\nDate: Sun, 31 Aug 2025 15:12:34 GMT\r\nContent-Type: text/html; charset=UTF-8\r\nServer: gvs 1.0\r\nContent-Length: 1561\r\nX-XSS-Protection: 0\r\nX-Frame-Options: SAMEORIGIN\r\n\r\n",
+          "port": 80,
+          "ip_str": "83.139.67.18"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:12:29.080268",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "faecf18e-9b73-4603-8ff4-6b4387c72eb4",
+            "crawler": "da082170496e1d9fffa27841c34a4fc492a9605a"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-48.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579568,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 5804,
+          "ip_str": "104.133.128.48"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:12:28.659128",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "3318df79ddd6eb8be712bcb310e94bbf23160760",
+            "options": {},
+            "module": "auto",
+            "id": "8946fc04-750e-4ba9-8adc-ca9deb623469"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-220.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579740,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 16046,
+          "ip_str": "104.133.128.220"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:12:11.473406",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "fdaad882f8a471cb097e14103f21131c697292fd",
+            "options": {},
+            "module": "auto",
+            "id": "7a94a280-7773-4242-91fb-ed24a595c704"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-79.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579599,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 4455,
+          "ip_str": "104.133.128.79"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:12:02.455309",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "c4a1c68a139ae1a35b7fac13d0f8d67ac84192ff",
+            "options": {},
+            "module": "auto",
+            "id": "58f1582b-0a89-4762-942d-80821b8ad0a8"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-80.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579600,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 12472,
+          "ip_str": "104.133.128.80"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:12:01.130366",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "d4dfd582-515c-4c32-8c19-077d35270eea",
+            "crawler": "9ba1aebd6fdc14ec02a2bae1c95ae331ea6f1080"
+          },
+          "hostnames": [
+            "zj6xTSy0rNY.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579520,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 6633,
+          "ip_str": "104.133.128.0"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:56.212464",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "7da49fe0-9cce-4ae3-bd74-865a5a6369cc",
+            "crawler": "bf213bc419cc8491376c12af31e32623c1b6f467"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-195.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579715,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 1200,
+          "ip_str": "104.133.128.195"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:50.814965",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "f472678d3612dae195173796d7fb0bc0646dedc8",
+            "options": {},
+            "module": "auto",
+            "id": "3bd6911a-7767-43a1-9ede-a20c4c21ed30"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-46.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579566,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 12517,
+          "ip_str": "104.133.128.46"
+        },
+        {
+          "ip": 2813556623,
+          "port": 22,
+          "transport": "tcp",
+          "version": "8.9p1 Ubuntu 3ubuntu0.13",
+          "cloud": {
+            "region": "JP-13",
+            "service": null,
+            "provider": "Vultr"
+          },
+          "location": {
+            "city": "\u014ci",
+            "region_code": "11",
+            "area_code": null,
+            "longitude": 139.7302,
+            "latitude": 35.609,
+            "country_code": "JP",
+            "country_name": "Japan"
+          },
+          "product": "OpenSSH",
+          "hash": 907811547,
+          "tags": [
+            "cloud"
+          ],
+          "timestamp": "2025-08-31T15:11:45.214216",
+          "hostnames": [
+            "167.179.119.143.google.com"
+          ],
+          "ssh": {
+            "hassh": "41ff3ecd1458b0bf86e1b4891636213e",
+            "fingerprint": "53:eb:b3:e0:59:21:bf:ff:e5:5b:b7:25:75:fe:23:d3",
+            "mac": "hmac-sha2-256",
+            "cipher": "aes128-ctr",
+            "key": "AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBMU1Ntmk2ViC0Gzd6MYCzCfe\n16ZD/2eBQj0kQFVb0JBW4crSGVlUpXFv0Qcn0rlDBTqKlSlPQ2bRFRPN5FZAvE4=\n",
+            "kex": {
+              "languages": [
+                ""
+              ],
+              "server_host_key_algorithms": [
+                "rsa-sha2-512",
+                "rsa-sha2-256",
+                "ecdsa-sha2-nistp256",
+                "ssh-ed25519"
+              ],
+              "encryption_algorithms": [
+                "chacha20-poly1305@openssh.com",
+                "aes128-ctr",
+                "aes192-ctr",
+                "aes256-ctr",
+                "aes128-gcm@openssh.com",
+                "aes256-gcm@openssh.com"
+              ],
+              "kex_follows": false,
+              "unused": 0,
+              "kex_algorithms": [
+                "curve25519-sha256",
+                "curve25519-sha256@libssh.org",
+                "ecdh-sha2-nistp256",
+                "ecdh-sha2-nistp384",
+                "ecdh-sha2-nistp521",
+                "sntrup761x25519-sha512@openssh.com",
+                "diffie-hellman-group-exchange-sha256",
+                "diffie-hellman-group16-sha512",
+                "diffie-hellman-group18-sha512",
+                "diffie-hellman-group14-sha256",
+                "kex-strict-s-v00@openssh.com"
+              ],
+              "compression_algorithms": [
+                "none",
+                "zlib@openssh.com"
+              ],
+              "mac_algorithms": [
+                "umac-64-etm@openssh.com",
+                "umac-128-etm@openssh.com",
+                "hmac-sha2-256-etm@openssh.com",
+                "hmac-sha2-512-etm@openssh.com",
+                "hmac-sha1-etm@openssh.com",
+                "umac-64@openssh.com",
+                "umac-128@openssh.com",
+                "hmac-sha2-256",
+                "hmac-sha2-512",
+                "hmac-sha1"
+              ]
+            },
+            "type": "ecdsa-sha2-nistp256"
+          },
+          "org": "The Constant Company, LLC",
+          "data": "SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.13\nKey type: ecdsa-sha2-nistp256\nKey: AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBMU1Ntmk2ViC0Gzd6MYCzCfe\n16ZD/2eBQj0kQFVb0JBW4crSGVlUpXFv0Qcn0rlDBTqKlSlPQ2bRFRPN5FZAvE4=\nFingerprint: 53:eb:b3:e0:59:21:bf:ff:e5:5b:b7:25:75:fe:23:d3\n\nKex Algorithms:\n\tcurve25519-sha256\n\tcurve25519-sha256@libssh.org\n\tecdh-sha2-nistp256\n\tecdh-sha2-nistp384\n\tecdh-sha2-nistp521\n\tsntrup761x25519-sha512@openssh.com\n\tdiffie-hellman-group-exchange-sha256\n\tdiffie-hellman-group16-sha512\n\tdiffie-hellman-group18-sha512\n\tdiffie-hellman-group14-sha256\n\tkex-strict-s-v00@openssh.com\n\nServer Host Key Algorithms:\n\trsa-sha2-512\n\trsa-sha2-256\n\tecdsa-sha2-nistp256\n\tssh-ed25519\n\nEncryption Algorithms:\n\tchacha20-poly1305@openssh.com\n\taes128-ctr\n\taes192-ctr\n\taes256-ctr\n\taes128-gcm@openssh.com\n\taes256-gcm@openssh.com\n\nMAC Algorithms:\n\tumac-64-etm@openssh.com\n\tumac-128-etm@openssh.com\n\thmac-sha2-256-etm@openssh.com\n\thmac-sha2-512-etm@openssh.com\n\thmac-sha1-etm@openssh.com\n\tumac-64@openssh.com\n\tumac-128@openssh.com\n\thmac-sha2-256\n\thmac-sha2-512\n\thmac-sha1\n\nCompression Algorithms:\n\tnone\n\tzlib@openssh.com\n",
+          "asn": "AS20473",
+          "cpe23": [
+            "cpe:2.3:a:openbsd:openssh:8.9p1",
+            "cpe:2.3:o:canonical:ubuntu_linux"
+          ],
+          "info": "protocol 2.0",
+          "isp": "The Constant Company, LLC",
+          "cpe": [
+            "cpe:/a:openbsd:openssh:8.9p1",
+            "cpe:/o:canonical:ubuntu_linux"
+          ],
+          "domains": [
+            "google.com"
+          ],
+          "ip_str": "167.179.119.143",
+          "os": "Linux",
+          "_shodan": {
+            "region": "eu",
+            "ptr": true,
+            "module": "ssh",
+            "id": "0623012e-527e-4a8f-a8e5-2e9974755d2e",
+            "options": {},
+            "crawler": "dc79311e158d77b90b4ea1af64800207c38f827f"
+          }
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:39.548715",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "109ea0de-e118-4f51-80ae-891207b036e2",
+            "crawler": "a519a67dafc8678bf6ec9bfd5fbcd192b0a275c6"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-198.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579718,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 9160,
+          "ip_str": "104.133.128.198"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:39.201437",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "nodata-tcp",
+            "ptr": true,
+            "options": {},
+            "id": "6355365b-8880-4bc8-aef9-a1d510adfdf7",
+            "crawler": "9ba1aebd6fdc14ec02a2bae1c95ae331ea6f1080"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-141.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579661,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 5858,
+          "ip_str": "104.133.128.141"
+        },
+        {
+          "hash": 1261479970,
+          "asn": "AS22581",
+          "http": {
+            "status": 404,
+            "robots_hash": -871861326,
+            "redirects": [],
+            "title_hash": -528944788,
+            "securitytxt": null,
+            "title": "Error 404 (Not Found)!!1",
+            "sitemap_hash": null,
+            "robots": "User-agent: *\nDisallow: /",
+            "dom_hash": 592782032,
+            "headers_hash": 1164103235,
+            "host": "208.49.194.30",
+            "html": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That\u2019s an error.</ins>\n  <p>The requested URL <code>/</code> was not found on this server.  <ins>That\u2019s all we know.</ins>\n",
+            "server_hash": 789017673,
+            "location": "/",
+            "securitytxt_hash": null,
+            "server": "gvs 1.0",
+            "sitemap": null,
+            "html_hash": 1735991695
+          },
+          "os": null,
+          "timestamp": "2025-08-31T15:11:38.259400",
+          "isp": "Broadband VI, LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "http",
+            "ptr": true,
+            "options": {},
+            "id": "7c484d0b-5f09-4b81-9749-98442ac853fa",
+            "crawler": "6f55d367cbfc8dfe8f206264b1aea3853dd5b496"
+          },
+          "hostnames": [
+            "cache.google.com"
+          ],
+          "location": {
+            "city": "Saint Croix",
+            "region_code": "010",
+            "area_code": null,
+            "longitude": -64.74698,
+            "latitude": 17.72751,
+            "country_code": "VI",
+            "country_name": "Virgin Islands, U.S."
+          },
+          "ip": 3492921886,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Adveniat",
+          "data": "HTTP/1.1 404 Not Found\r\nDate: Sun, 31 Aug 2025 15:11:38 GMT\r\nContent-Type: text/html; charset=UTF-8\r\nServer: gvs 1.0\r\nContent-Length: 1561\r\nX-XSS-Protection: 0\r\nX-Frame-Options: SAMEORIGIN\r\n\r\n",
+          "port": 80,
+          "ip_str": "208.49.194.30"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:37.177209",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "c40ecb870c7d5b814ace96f62bd23f255aa42576",
+            "options": {},
+            "module": "auto",
+            "id": "df2b8e42-de39-4122-bc61-78a28794944e"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-216.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579736,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 8884,
+          "ip_str": "104.133.128.216"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:35.337926",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "module": "blackshades",
+            "ptr": true,
+            "options": {},
+            "id": "f8c8a72c-9b4b-45f5-968f-4be44b75178e",
+            "crawler": "6d64feef3c6422575abbbf34b1a2e0d9a29b812d"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-152.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579672,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 4444,
+          "ip_str": "104.133.128.152"
+        },
+        {
+          "product": "Microsoft IIS httpd",
+          "hash": 894897037,
+          "os": "Windows",
+          "asn": "AS36909",
+          "timestamp": "2025-08-31T15:11:33.700048",
+          "isp": "Habari Node Public Limited",
+          "transport": "tcp",
+          "cpe": [
+            "cpe:/a:microsoft:internet_information_services",
+            "cpe:/a:microsoft:internet_information_services:10.0",
+            "cpe:/o:microsoft:windows"
+          ],
+          "_shodan": {
+            "region": "eu",
+            "module": "consul",
+            "ptr": true,
+            "options": {},
+            "id": "218aa758-97f2-4c08-9c06-ce47b7d74cea",
+            "crawler": "7f43fd5d79803cb945bdded9cda35381c22ebcc3"
+          },
+          "cpe23": [
+            "cpe:2.3:a:microsoft:internet_information_services",
+            "cpe:2.3:a:microsoft:internet_information_services:10.0",
+            "cpe:2.3:o:microsoft:windows"
+          ],
+          "hostnames": [
+            "host-41-220-141-68.habari.co.tz",
+            "cache.google.com"
+          ],
+          "location": {
+            "city": "Kiratu",
+            "region_code": "01",
+            "area_code": null,
+            "longitude": 35.66667,
+            "latitude": -3.33333,
+            "country_code": "TZ",
+            "country_name": "Tanzania, United Republic of"
+          },
+          "version": "10.0",
+          "ip": 702319940,
+          "domains": [
+            "habari.co.tz",
+            "google.com"
+          ],
+          "org": "Habari Node Ltd",
+          "data": "HTTP/1.1 302 Found\r\nCache-Control: private\r\nContent-Type: text/html; charset=utf-8\r\nLocation: /Account/LogOn\r\nServer: Microsoft-IIS/10.0\r\nX-AspNetMvc-Version: 5.2\r\nX-AspNet-Version: 4.0.30319\r\nX-Powered-By: ASP.NET\r\nDate: Sun, 31 Aug 2025 15:11:33 GMT\r\nContent-Length: 131\r\n\r\n<html><head><title>Object moved</title></head><body>\r\n<h2>Object moved to <a href=\"/Account/LogOn\">here</a>.</h2>\r\n</body></html>\r\n",
+          "port": 8500,
+          "ip_str": "41.220.141.68"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:27.940371",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "c40ecb870c7d5b814ace96f62bd23f255aa42576",
+            "options": {},
+            "module": "auto",
+            "id": "8157554b-911b-4161-96d0-cdc7cc249597"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-208.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579728,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 18080,
+          "ip_str": "104.133.128.208"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:26.052134",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "fdaad882f8a471cb097e14103f21131c697292fd",
+            "options": {},
+            "module": "auto",
+            "id": "990291d5-c3e7-4e7c-b6c2-9457cb29021d"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-74.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579594,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 5605,
+          "ip_str": "104.133.128.74"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:25.609379",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "c4a1c68a139ae1a35b7fac13d0f8d67ac84192ff",
+            "options": {},
+            "module": "auto",
+            "id": "002337a3-cf7e-40be-aa42-5e2de5643d4a"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-11.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579531,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 87,
+          "ip_str": "104.133.128.11"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:22.275903",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "fdaad882f8a471cb097e14103f21131c697292fd",
+            "options": {},
+            "module": "auto",
+            "id": "fe18c355-b095-42e1-aa08-7580de25db89"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-209.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579729,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 1012,
+          "ip_str": "104.133.128.209"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:21.719014",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "c40ecb870c7d5b814ace96f62bd23f255aa42576",
+            "options": {},
+            "module": "auto",
+            "id": "5e6169b5-7a53-419d-af0a-9972d132cda3"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-15.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579535,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 9003,
+          "ip_str": "104.133.128.15"
+        },
+        {
+          "asn": "AS13370",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:19:15.866625",
+          "isp": "Ziply Fiber",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "auto",
+            "ptr": true,
+            "options": {},
+            "id": "21a4ad5a-50a0-4a95-a523-68ffd5b715c2",
+            "crawler": "b7e172aad7e9ee5ee713a53e504c71bd19d7b284"
+          },
+          "hostnames": [
+            "cache.google.com"
+          ],
+          "location": {
+            "city": "Rock Island",
+            "region_code": "WA",
+            "area_code": null,
+            "longitude": -120.14395,
+            "latitude": 47.37707,
+            "country_code": "US",
+            "country_name": "United States"
+          },
+          "ip": 1065824433,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Ziply Fiber",
+          "data": "",
+          "port": 22,
+          "ip_str": "63.135.48.177"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:13.332616",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "module": "http-simple-new",
+            "ptr": true,
+            "options": {},
+            "id": "94a46a83-62e0-4aa8-8869-d090b8f26419",
+            "crawler": "1e4769fde0b9dbe1f84ba3a427cb5b0e415246c1"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-255.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579775,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 5801,
+          "ip_str": "104.133.128.255"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:06.122013",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "socks5-proxy",
+            "ptr": true,
+            "options": {},
+            "id": "596ff1f1-b7c2-4088-8d52-8139e3c5df61",
+            "crawler": "6f55d367cbfc8dfe8f206264b1aea3853dd5b496"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-155.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579675,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 63260,
+          "ip_str": "104.133.128.155"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:05.583666",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "3318df79ddd6eb8be712bcb310e94bbf23160760",
+            "options": {},
+            "module": "auto",
+            "id": "ca77002f-5aea-48d0-8872-dda4abada8ca"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-217.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579737,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 12263,
+          "ip_str": "104.133.128.217"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:03.277117",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "c40ecb870c7d5b814ace96f62bd23f255aa42576",
+            "options": {},
+            "module": "auto",
+            "id": "0e4a579b-2475-4f9e-90a0-c08f91ddda79"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-92.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579612,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 11680,
+          "ip_str": "104.133.128.92"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:01.344996",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "f472678d3612dae195173796d7fb0bc0646dedc8",
+            "options": {},
+            "module": "auto",
+            "id": "cbd5896a-f1d5-4549-8142-1a926ed62aa0"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-4.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579524,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 9159,
+          "ip_str": "104.133.128.4"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:11:00.180822",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "c40ecb870c7d5b814ace96f62bd23f255aa42576",
+            "options": {},
+            "module": "auto",
+            "id": "97f9452f-592b-402b-8292-5f4f6171ada1"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-138.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579658,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 8144,
+          "ip_str": "104.133.128.138"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:10:58.514009",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "8f9776facb65747441d1d26b112981f75def6d58",
+            "options": {},
+            "module": "auto",
+            "id": "0796a851-32ed-452c-b6be-b3c2ee3a766c"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-129.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579649,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 16667,
+          "ip_str": "104.133.128.129"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:10:57.618254",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "fdaad882f8a471cb097e14103f21131c697292fd",
+            "options": {},
+            "module": "auto",
+            "id": "a2e39db2-1d48-4bc1-bd8e-589dc6ebf38c"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-97.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579617,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 2271,
+          "ip_str": "104.133.128.97"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:10:56.798678",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "mikrotik-routeros-api",
+            "ptr": true,
+            "options": {},
+            "id": "c78dac06-8afd-4f7d-9f21-a62b11aaeb25",
+            "crawler": "9ba1aebd6fdc14ec02a2bae1c95ae331ea6f1080"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-205.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579725,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 8728,
+          "ip_str": "104.133.128.205"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:10:40.940743",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "183aedde9594e3d49e91570009c85867172c71c6",
+            "options": {},
+            "module": "auto",
+            "id": "4c977426-3a27-4e6e-a4d1-e135b56e0c42"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-70.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579590,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 12324,
+          "ip_str": "104.133.128.70"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:10:40.437055",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "https",
+            "ptr": true,
+            "options": {},
+            "id": "886aaa1e-0ac5-4b25-985b-2e23998bc1fa",
+            "crawler": "240a12b6c2ac5dba30ed961e4ab8f056540fdaf0"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-230.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579750,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 311,
+          "ip_str": "104.133.128.230"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:10:37.324642",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "module": "nuclear-rat",
+            "ptr": true,
+            "options": {},
+            "id": "9f38612e-b79c-4fda-bd2a-8f9188f23cec",
+            "crawler": "6d64feef3c6422575abbbf34b1a2e0d9a29b812d"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-194.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579714,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 12345,
+          "ip_str": "104.133.128.194"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:10:35.689730",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "7b501725715d33cda563c0465bb3001da0cfdd2c",
+            "options": {},
+            "module": "auto",
+            "id": "408dac48-5d17-40b8-a43a-e5f3c2d577f8"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-48.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579568,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 49682,
+          "ip_str": "104.133.128.48"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:10:34.568024",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "http-simple-new",
+            "ptr": true,
+            "options": {},
+            "id": "e3e39eb3-a974-41eb-afff-cfabe7465888",
+            "crawler": "cdd92e2d835a37d2798fa6c7105171f4d214012f"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-53.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579573,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 19071,
+          "ip_str": "104.133.128.53"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:10:30.464298",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "c4a1c68a139ae1a35b7fac13d0f8d67ac84192ff",
+            "options": {},
+            "module": "auto",
+            "id": "23df6547-cd33-40f2-9ae8-1dea7acc8961"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-89.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579609,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 9059,
+          "ip_str": "104.133.128.89"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:10:27.376648",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "f472678d3612dae195173796d7fb0bc0646dedc8",
+            "options": {},
+            "module": "auto",
+            "id": "8bd29974-846c-4556-a036-0196b76ca44a"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-3.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579523,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 45005,
+          "ip_str": "104.133.128.3"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:10:27.187082",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "ece74baf084aa99e6422133ec0b84bafd391fc44",
+            "options": {},
+            "module": "auto",
+            "id": "02718760-60ee-4615-a40e-d67f98554422"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-48.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579568,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 22000,
+          "ip_str": "104.133.128.48"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:10:26.197244",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "eu",
+            "module": "general-electric-srtp",
+            "ptr": true,
+            "options": {},
+            "id": "847e01d8-9018-44b8-bf56-f25764c42421",
+            "crawler": "bf213bc419cc8491376c12af31e32623c1b6f467"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-26.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579546,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 18245,
+          "ip_str": "104.133.128.26"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:10:23.846998",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "ece74baf084aa99e6422133ec0b84bafd391fc44",
+            "options": {},
+            "module": "auto",
+            "id": "81b16da7-33ad-4314-9a53-e4fabb812bbd"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-10.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579530,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 5996,
+          "ip_str": "104.133.128.10"
+        },
+        {
+          "asn": "AS396982",
+          "hash": 0,
+          "os": null,
+          "timestamp": "2025-08-31T15:10:19.660917",
+          "isp": "Google LLC",
+          "transport": "tcp",
+          "_shodan": {
+            "region": "na",
+            "crawler": "183aedde9594e3d49e91570009c85867172c71c6",
+            "options": {},
+            "module": "auto",
+            "id": "5aa46e02-d339-4faf-8704-30e8961bc7ef"
+          },
+          "hostnames": [
+            "ncc-poc-104-133-128-166.corp.google.com"
+          ],
+          "location": {
+            "city": "Z\u00fcrich",
+            "region_code": "ZH",
+            "area_code": null,
+            "longitude": 8.5327,
+            "latitude": 47.3601,
+            "country_code": "CH",
+            "country_name": "Switzerland"
+          },
+          "ip": 1753579686,
+          "domains": [
+            "google.com"
+          ],
+          "org": "Google LLC",
+          "data": "",
+          "port": 12468,
+          "ip_str": "104.133.128.166"
+        }
+      ],
+      "total": 415993
+    }
+  }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Settings</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        form { margin-top: 20px; }
+        label { display: block; margin-top: 10px; }
+        input[type="text"], input[type="password"] {
+            width: 300px;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px 15px;
+            border: none;
+            background: #4CAF50;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h1>Settings</h1>
+    <form method="post" action="/settings">
+        <label for="api_key">Shodan API Key:</label>
+        <input type="text" id="api_key" name="api_key" placeholder="Enter your Shodan API key">
+
+        <label for="other">Other Setting:</label>
+        <input type="text" id="other" name="other" placeholder="Enter another value">
+
+        <button type="submit">Save</button>
+    </form>
+</body>
+</html>
